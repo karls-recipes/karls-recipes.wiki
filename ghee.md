@@ -21,7 +21,7 @@ I just use whipping cream.
 
 But.
 
-It is very important to choose grass-fed cows for your cream. 
+It is very important to choose grass-fed cows for your cream and yogurt. 
 Particularly, most American dairy products do not come from grass-fed cows. 
 Grass-fed cows produce tastier and healthier cream. 
 
@@ -36,13 +36,37 @@ you can use whatever you like.
 ### Ingredients
 
 * Whipping cream (2 pints)
-* Whole milk yogurt (1/4 cup)
+* Whole milk plain yogurt (1/4 cup)
 * An infrared thermometer (because it's a fun and useful gadget)
 
 ### Instructions
 
-Raise the whipping cream to 180&deg;F over medium high heat, 
-stirring constantly to keep the bottom from burning.
-Doing this develops the milk proteins (about 10 minutes).
+1. Raise the whipping cream to 180&deg;F over medium high heat, stirring constantly to keep the bottom from burning.  Doing this develops the milk proteins (about 10 minutes).
 
-Let cool to 120&deg;F (about 90 minutes).
+1. Let cool to 120&deg;F (about 90 minutes).
+
+1. Stir in the yogurt and mix thoroughly.
+
+1. Cover and let stand till thick (about 12-24 hours).
+
+1. Refrigate at least 24 hours to cool and thicken further.
+
+1. Using plastic spatula, scrape fermented cream into mixing bowl. 
+
+1. Although you can use the whisk beater, I'd recommend the sturdy heart-shaped blade that churns well. Beat cream slowly at first to minimize splatter.
+
+1. Increase speed and whip cream (about 5-25 minutes depending on fat content of cream)
+
+1. As soon as cream deflates and starts lumping with some splashes, reduce speed to avoid splatter as the buttermilk forms.
+
+1. Pour off bultermilk into a separate bowl using a sieve. Drain well and return any butter from the sieve to the mixing bowl.
+
+1. Continue churning/sieving until you can get any more buttermilk. The less buttermilk you have, the faster the next step will be.
+
+1. Cover and store buttermilk for later use. Make pancakes. Make a lassi. All good.
+
+1. Put fermented butter in a saucepan and heat on medium or medium-low heat. You want to evaporate any remaining buttermilk but not burn the milk solids. You'll hear steady bubbling as any remaining buttermilk evaporates. You'll also smell the milk solids gain a nutty smell as they brown.
+
+1. When the bubbling calms down and before the milk solids get too brown, turn off the burner.
+
+1. At this point you face a choice. Traditionally, the milk solids are strained off so that the ghee can be stored at room temperature and can be used for frying. However, if you refrigerate your ghee and only use it for mild cooking, you can skip the straining. If you want to strain the milk solids out, just use a fine mesh tea strainer. Milk solids can be used in breads or discarded.
