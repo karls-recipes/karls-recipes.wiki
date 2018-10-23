@@ -60,9 +60,10 @@ Add whole spices such as cumin. Stir in and let sit.
 Add ground spices of choice. My masala uses coriander seeds,
 cardamom pods, cumin, turmeric, cloves and fennel in order of decreasing size.
 I keep a jar aside and add about a 1.5 teaspoons of ground spice.
+Stir in and let sit.
 
 ### Sauce layer
-Add a liquid and bring to a simmer.
+Add a liquid, stir to mix and bring to a simmer.
 
 Simmer on low heat. (10 minutes)
 
