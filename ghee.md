@@ -69,4 +69,4 @@ you can use whatever you like.
 
 1. When the bubbling calms down and before the milk solids get too brown, turn off the burner.
 
-1. At this point you have a choice. Traditionally, the milk solids are strained off so that the ghee can be stored at room temperature and can be used for frying. However, if you refrigerate your ghee and only use it for mild cooking, you can skip the straining. If you want to strain the milk solids out, just use a fine mesh tea strainer. Milk solids can be used in breads or discarded.
+1. At this point you have a choice. Traditionally, the milk solids are strained off so that the ghee can be stored at room temperature and can be used for frying. However, if you refrigerate your ghee and only use it for mild cooking, you can skip the straining. If you want to strain the milk solids out, just use a fine mesh tea strainer. Strained milk solids can be used in breads or discarded.
