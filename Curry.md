@@ -10,7 +10,7 @@ The longest cooking ingredients go in first,
 followed by other layers until the last layer consists of fresh,
 delicate vegetables.
 Your goal is to build a tower of flavor.
-The foundation of your tower will carmelizing slightly while the top steams gently to preserve nutrients and flavor.
+The foundation of your tower will carmelize slightly while the top steams gently to preserve nutrients and flavor.
 
 ### Salt
 Salt is a bad substitute for flavor. 
