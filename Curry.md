@@ -26,7 +26,7 @@ and cook sauces on medium to medium-high heat.
 With a steel skillet, if the food sticks, your burner is too hot.
 
 ### Bottom Layer
-Melt 2 tablespoons of ghee in a plain steel skillet over medium high heat with 
+Melt 2 tablespoons of [[ghee]] in a plain steel skillet over medium high heat with 
 about 1 heaping teaspoon of salt. The salt incorporates into the bottom layer.
 
 Start the bottom layer with onions chopped into 5x5mm squares.
