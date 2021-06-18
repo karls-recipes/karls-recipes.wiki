@@ -31,6 +31,6 @@ Refrigerate, covered, 30m
 
 Cook meatballs without deep frying by browning in oil and finishing in air fryer:
 * Shape meatballs with two teaspoons
-* Heat 5T olive oil in small iron pan
+* Heat 46g olive oil in 8" iron pan to 350F
 * Brown meatball bottoms in pan
 * Air fry browned meatballs 400F 6m
