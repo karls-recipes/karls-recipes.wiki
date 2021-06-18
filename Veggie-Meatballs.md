@@ -34,17 +34,3 @@ Cook meatballs without deep frying by browning in oil and finishing in air fryer
 * Heat 5T olive oil in small iron pan
 * Brown meatball bottoms in pan
 * Air fry browned meatballs 400F 6m
-
-
-© 2021 GitHub, Inc.
-Terms
-Privacy
-Security
-Status
-Docs
-Contact GitHub
-Pricing
-API
-Training
-Blog
-About
