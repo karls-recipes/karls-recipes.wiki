@@ -27,10 +27,15 @@ Blend fine:
 Add and blend fine:
 * cooled browned mushrooms mix
 
-Refrigerate, covered, 30m
+Cover and chill 30m...
 
-Cook meatballs without deep frying by browning in oil and finishing in air fryer:
+Brown meatballs:
 * Shape meatballs with two teaspoons
-* Heat 46g olive oil in 8" iron pan to 350F
+* Heat 40g olive oil in 8" iron pan to 330-350F
 * Brown meatball bottoms in pan
-* Air fry browned meatballs 400F 6m
+
+Finish meatballs as preferred:
+* Fry other side of meatballs (hearty) OR 
+* Air fry browned meatballs 400F 8m (less oil)
+
+Serve with brown gravy, potatoes and greens
