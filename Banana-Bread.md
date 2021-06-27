@@ -3,7 +3,7 @@ Preheat oven to 350F
 Blend thoroughly:
 
 * 2 cups (250g) all-purpose flour (spoon & leveled)
-* 1 teaspoon baking soda
+* 1 teaspoon baking SODA
 * 1/4 teaspoon salt
 * 1/2 teaspoon ground cinnamon
 * 1/2 cup (1 stick or 115g) unsalted butter, softened to room temperature
