@@ -13,7 +13,7 @@ Add melted shortening to dry ingredients while pans heats up fully.
 Blend
 * egg yolks 
 * 1tsp vanilla
-* 1 cup milk or buttermilk
+* 80g milk or buttermilk (100% hydration)
 
 Mix egg yolk mixture to dry ingredients and fold into egg whites.
 
