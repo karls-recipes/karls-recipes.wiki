@@ -11,7 +11,7 @@ Add and brown
 * 1/2 onion, minced
 
 Add and blend
-* 1 large clove garlic, minced
+* 2 cloves garlic, minced
 * 1 hot pepper, minced
 
 Cool.
@@ -26,6 +26,7 @@ Blend fine:
 
 Add and blend fine:
 * cooled browned mushrooms mix
+* 1 egg
 
 Cover and chill 30m...
 
