@@ -39,4 +39,4 @@ Finish meatballs as preferred:
 * Fry other side of meatballs (hearty) OR 
 * Air fry browned meatballs 400F 8m (less oil)
 
-Serve with brown gravy, potatoes and greens
+Serve with brown gravy, greens and potatoes/rolls
