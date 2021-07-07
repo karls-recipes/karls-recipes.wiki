@@ -1,10 +1,10 @@
 ### Ingredients
 
 Soak overnite:
-* 1/2 cup (74g) garbanzo beans covered with 1 cup water
+* 74g (1/2 cup) garbanzo beans covered with 1 cup water
 
 Brown in dry pan on medium high
-* 8oz mushrooms, chopped
+* 226g (8oz) mushrooms, chopped
 
 Add and brown
 * 3T olive oil
@@ -22,7 +22,7 @@ Blend fine:
 * rosemary to taste
 * 4-6g oat flakes
 * 1T baking powder
-* 8oz minced herbs (e.g., cilantro, basil, parsley)
+* 100g minced herbs (e.g., cilantro, basil, parsley)
 
 Add and blend fine:
 * cooled browned mushrooms mix
