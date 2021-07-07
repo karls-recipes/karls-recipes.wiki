@@ -13,6 +13,7 @@ Add and brown
 Add and blend
 * 2 cloves garlic, minced
 * 1 hot pepper, minced
+* 2 pinches rosemary, minced
 
 Cool.
 
