@@ -17,7 +17,7 @@ Add and blend
 Cool.
 
 Blend fine:
-* soaked garbanzo beans
+* drained garbanzo beans
 * 20g grated parmesan
 * rosemary to taste
 * 4-6g oat flakes
