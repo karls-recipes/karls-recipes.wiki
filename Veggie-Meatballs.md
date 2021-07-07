@@ -8,7 +8,7 @@ Brown in dry pan on medium high
 
 Add and brown
 * 3T olive oil
-* 1/2 onion, minced
+* 100g (1/2) onion, minced
 
 Add and blend
 * 2 cloves garlic, minced
