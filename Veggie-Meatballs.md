@@ -1,7 +1,7 @@
 ### Ingredients
 
 Soak overnite:
-* 1/2 cup garbanzo beans soaked overnight
+* 1/2 cup (74g) garbanzo beans covered with 1 cup water
 
 Brown in dry pan on medium high
 * 8oz mushrooms, chopped
@@ -17,7 +17,7 @@ Add and blend
 Cool.
 
 Blend fine:
-* 1/2 cup garbanzo beans soaked overnight
+* soaked garbanzo beans
 * 20g grated parmesan
 * rosemary to taste
 * 4-6g oat flakes
