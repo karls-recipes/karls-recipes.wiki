@@ -22,7 +22,7 @@ Blend fine:
 * 20g grated Jarlsberg (or Parmesan) cheese
 * rosemary to taste
 * 4-6g oat flakes
-* 1T baking powder
+* 1tsp baking powder
 * 100g minced herbs (e.g., cilantro, basil, parsley)
 
 Add and blend fine:
