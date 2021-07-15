@@ -19,6 +19,7 @@ Cool.
 
 Blend fine:
 * drained garbanzo beans
+* 4g chopped dried tomatoes
 * 20g grated Jarlsberg (or Parmesan) cheese
 * rosemary to taste
 * 4-6g oat flakes
