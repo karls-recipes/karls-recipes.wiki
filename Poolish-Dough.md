@@ -3,14 +3,13 @@ A great starter for bread or pizza.
 The day before, make the poolish.  Mix thoroughly, cover and rest on counter:
 
 * 100g flour
-* 100g water (i.e., 100% hydration)
+* 100g water or buttermilk (i.e., 100% hydration)
 * 1tsp yeast
-* 1tsp sugar
 
 Four hours before, blend for 5 minutes in a stand mixer:
 
 * poolish
-* 100g liquid (water, buttermilk, and/or yogurt)
+* 100g liquid (water)
 * 20g ghee
 * 1/2tsp salt
 * 120g flour 
@@ -47,6 +46,9 @@ to slide dough into oven. Bake 6m at 450F. Bake 7m at 350F.
 ### Pizza
 With floured fingers, shape into pizza.
 Add toppings and bake at 450F for 9 minutes.
+
+
+
 
 
 
