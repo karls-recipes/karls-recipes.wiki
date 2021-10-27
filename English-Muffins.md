@@ -4,7 +4,7 @@ The evening before, make the poolish.  Mix thoroughly, cover and rest on counter
 * 100g water or buttermilk (i.e., 100% hydration)
 * 1/2 tsp yeast
 
-Four hours before, blend for 10 minutes in a stand mixer:
+In the morning, blend for 10 minutes in a stand mixer:
 
 * poolish
 * 75g water
@@ -21,42 +21,18 @@ Cover mixer bowl and let rise at 90F for one hour, then:
 * fold left third, then right third over middle third
 * repeat folds as necessary until doughball keeps its shape
 * place dough back in bowl
-* also warm up [iron griddle](https://smile.amazon.com/dp/B00008GKDN) to 90F
 
-Cover bowl and let rise at 90F for 30 minutes, then:
+Cover bowl and let rise at 90F for 30 minutes with [iron griddle](https://smile.amazon.com/dp/B00008GKDN), then:
 
 * Fold into ball
 * Split into four pieces
 * Form each piece into a ball
 * Roll each ball with cornmeal and flatten onto 90F griddle
 
-Cover
- griddle
-
-Repeat every 30m until dough has doubled--it's somewhat faster if dough rests at 90F.
-
-45 minutes before, preheat oven to 450F. 
-
-Portion and shape into balls:
-
-* with a bowl scraper, turn out dough onto floured countertop
-* with a dough scraper, separate dough ball into 4 portions
-* stretch and fold each portion into a ball
-* coat bottoms with cornmeal and place on parchment paper
-* mist tops with water
-* cover and let rise for 30m
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+To cook:
+* flip each muffin once
+* place griddle on low heat (30%)
+* cook for 15m and flip
+* cook for 10m
+* cool on rack
+* split with fork and toast
