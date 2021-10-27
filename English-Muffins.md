@@ -14,7 +14,7 @@ Four hours before, blend for 10 minutes in a stand mixer:
 
 If dough hasn't separated cleanly from mixer bowl, add a bit more flour until it does.
 
-Cover mixer bowl and let rise at 90F for one hour: 
+Cover mixer bowl and let rise at 90F for one hour, then: 
 * with a bowl scraper, turn out dough onto clean countertop
 * with moist hands and dough scraper, stretch out dough into a sheet
 * fold rear third, then front third over middle third
@@ -23,10 +23,9 @@ Cover mixer bowl and let rise at 90F for one hour:
 * place dough back in bowl
 * also warm up [iron griddle](https://smile.amazon.com/dp/B00008GKDN) to 90F
 
-Cover  bowl nd let rise at 90F for 30 minute
-, then:*
+Cover bowl and let rise at 90F for 30 minutes, then:
 
- Fold into ball
+* Fold into ball
 * Split into four pieces
 * Form each piece into a ball
 * Roll each ball with cornmeal and flatten onto 90F griddle
