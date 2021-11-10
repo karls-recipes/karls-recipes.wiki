@@ -14,7 +14,7 @@ In the morning, blend in a stand mixer:
 * 75g water
 * 20g ghee
 * 1/2tsp salt
-* 100-110g white flour (or more to unstick from bowl after 10m)
+* 100-110g white flour (i.e., just enough to unstick from bowl after 10m)
 
 Cover dough in mixer bowl and let rise at 90F for one hour, then
 stretch and fold into a ball on clean countertop with moist
