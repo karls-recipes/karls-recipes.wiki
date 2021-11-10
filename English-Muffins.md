@@ -6,15 +6,15 @@ The evening before, make the poolish.  Mix thoroughly, cover and rest on counter
 * 15g ground flax seed 
 * 70g white flour
 * 100g buttermilk (i.e., 100% hydration)
-* 1/2 tsp yeast
+* 1.5g yeast
 
 In the morning, blend in a stand mixer:
 
 * poolish
 * 75g water
 * 20g ghee
-* 1/2tsp salt
-* 100-110g white flour (i.e., just enough to unstick from bowl after 10m)
+* 2g salt
+* 100-110g white flour (i.e., just enough to totally unstick from bowl after 10m)
 
 Cover dough in mixer bowl and let rise at 90F for one hour, then
 stretch and fold into a ball on clean countertop with moist
