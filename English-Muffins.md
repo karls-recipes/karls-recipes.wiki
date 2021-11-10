@@ -2,9 +2,9 @@
   src=https://raw.githubusercontent.com/wiki/karls-recipes/karls-recipes/img/english-muffins.JPG
   height=200px></a>
 
-<h5>
+<h4>
 Fluffy and tasty english muffins</br> are quite the treat.
-</h5>
+</h4>
 
 The evening before, make the poolish.  Mix thoroughly, cover and rest on counter:
 
