@@ -1,7 +1,9 @@
 <a src=https://raw.githubusercontent.com/wiki/karls-recipes/karls-recipes/img/english-muffins.JPG><img
   src=https://raw.githubusercontent.com/wiki/karls-recipes/karls-recipes/img/english-muffins.JPG
   height=200px></a>
-Fluffy and tasty english muffins are quite the treat.
+Fluffy and tasty,</br>
+english muffins</br> 
+are quite the treat.
 
 The evening before, make the poolish.  Mix thoroughly, cover and rest on counter:
 
