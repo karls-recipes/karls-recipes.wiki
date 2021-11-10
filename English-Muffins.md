@@ -6,7 +6,7 @@
 Fluffy and tasty english muffins</br> are quite the treat.
 </h4>
 
-The evening before, make the poolish.  Mix thoroughly, cover and rest on counter:
+The evening before, make the poolish.  Mix thoroughly, place in covered bowl and leave on counter:
 
 * 15g spelt flour
 * 15g ground flax seed 
