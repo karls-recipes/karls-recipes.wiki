@@ -1,31 +1,46 @@
 The evening before, make the poolish.  Mix thoroughly, cover and rest on counter:
 
-* 10g spelt flour
-* 10g ground flax seed 
-* 80g white flour
-* 100g water or buttermilk (i.e., 100% hydration)
+* 15g spelt flour
+* 15g ground flax seed 
+* 70g white flour
+* 100g buttermilk (i.e., 100% hydration)
 * 1/2 tsp yeast
 
-In the morning, blend for 10 minutes in a stand mixer:
+In the morning, blend in a stand mixer:
 
 * poolish
 * 75g water
 * 20g ghee
 * 1/2tsp salt
-* 100g white flour (or more to unstick from bowl)
+* 100-110g white flour (or more to unstick from bowl after 10m)
 
 Cover dough in mixer bowl and let rise at 90F for one hour, then
 stretch and fold into a ball on clean countertop with moist
-hands and bowl scraper. 
+hands and bowl scraper. Stretching and folding gently develops 
+the gluten network.
 
 Cover dowgh in mixing bowl and let rise at 90F for 30 minutes with 
-[iron griddle](https://smile.amazon.com/dp/B00008GKDN), 
-then split into four balls. Duest each ball in cornmeal and
-place on 90F griddle.
+[iron griddle](https://smile.amazon.com/dp/B00008GKDN), then:
+* stretch and fold dough
+* split dough into four parts 
+* stretch fold and shape each part into a ball
+* Dust griddle with cornmeal and warm t0 90F
+* Dust each ball in cornmeal and place on griddle
 
-Flip each muffin once and place griddle on stove at low heat (30%).
-Cook for 15m and flip. Cook for 10m or until done.
+Cover griddle and let rise at 90F for 30 minutes, then:
+* flip each muffin once so that gravity can create muffin shape 
+* place griddle on stove at low heat (30%)
+* cook for 15m, checking griddle for even temperatures and rotate muffins as required
+* flip muffins (bottoms will be done and barely brown)
+* cook for 10m, checking griddle for even temperatures and rotate muffins as required
+* flip muffins (tops will be done and barely brown)
+* turn off heat, cover and let cool as muffin insides cook
 
-Cool on rack.
+Split your fluffy, tasty english muffins with a fork and toast as desired.
 
-Split with fork and toast as desired.
+NOTES:
+* This recipe was developed an induction stove but other stoves will work as well. Use largest burner. 
+* Fiercely monitor the griddle with an infrared thermometer during cooking. Shift muffins and/or griddle as required for even cooking. Thick muffins need to cook thoroughly and evenly without excessive browning.
+* The poolish provides rich taste and also allows the yeast to muliply evenly throughout. That's why you don't need a lot of yeast--it grows overnight.
+* Flipping the muffins before cooking maximizes fluffiness and eliminates the need to shape the muffin
+* Flipping and covering the muffins at the end ensures the insides get done. Cover with a metal led that doesn't squish the muffins.
