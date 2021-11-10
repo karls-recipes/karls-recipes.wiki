@@ -1,3 +1,5 @@
+Fluffy and tasty english muffins are quite the treat.
+
 The evening before, make the poolish.  Mix thoroughly, cover and rest on counter:
 
 * 15g spelt flour
@@ -37,10 +39,11 @@ Cover griddle and let rise at 90F for 30 minutes, then:
 * turn off heat, cover and let cool as muffin insides cook
 
 Split your fluffy, tasty english muffins with a fork and toast as desired.
+Cover when cool and store at room temperature for a day or two if they last that long.
 
 NOTES:
-* This recipe was developed an induction stove but other stoves will work as well. Use largest burner. 
+* This recipe was developed using an induction stove but other stoves will work as well as long as the heat is even. Induction stoves cool off immediately, so you may need to take the hot griddle off the stove when the muffins are done. Be sure to use largest burner. 
 * Fiercely monitor the griddle with an infrared thermometer during cooking. Shift muffins and/or griddle as required for even cooking. Thick muffins need to cook thoroughly and evenly without excessive browning.
 * The poolish provides rich taste and also allows the yeast to muliply evenly throughout. That's why you don't need a lot of yeast--it grows overnight.
 * Flipping the muffins before cooking maximizes fluffiness and eliminates the need to shape the muffin
-* Flipping and covering the muffins at the end ensures the insides get done. Cover with a metal led that doesn't squish the muffins.
+* Flipping and covering the muffins at the end ensures the insides get done. Cover with a metal lid that doesn't squish the muffins.
