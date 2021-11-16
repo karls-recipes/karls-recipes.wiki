@@ -35,8 +35,7 @@ Cover dowgh in mixing bowl and let rise at 90F for 30 minutes with
 * Dust griddle with cornmeal and warm t0 90F
 * Dust each ball in cornmeal and place on griddle
 
-Cover griddle and let rise at 90F for 30 minutes, then:
-* flip each muffin once so that gravity can create muffin shape 
+Cover griddle and let rise at 90F for 40 minutes, then:
 * place griddle on stove at low heat (30%)
 * cook for 15m, checking griddle for even temperatures and rotate muffins as required
 * flip muffins (bottoms will be done and barely brown)
@@ -51,5 +50,5 @@ NOTES:
 * This recipe was developed using an induction stove but other stoves will work as well as long as the heat is even. Induction stoves cool off immediately, so you may need to take the hot griddle off the stove when the muffins are done. Be sure to use largest burner. 
 * Fiercely monitor the griddle with an infrared thermometer during cooking. Shift muffins and/or griddle as required for even cooking. Thick muffins need to cook thoroughly and evenly without excessive browning.
 * The poolish provides rich taste and also allows the yeast to muliply evenly throughout. That's why you don't need a lot of yeast--it grows overnight.
-* Flipping the muffins before cooking maximizes fluffiness and eliminates the need to shape the muffin
+* The muffin rise of 40m is critical and ensures that the muffins are neither too thick or thin.
 * Flipping and covering the muffins at the end ensures the insides get done. Cover with a metal lid that doesn't squish the muffins.
