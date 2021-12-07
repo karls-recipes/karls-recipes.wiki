@@ -11,16 +11,16 @@ The evening before, make the poolish.  Mix thoroughly, place in covered bowl and
 * 15g spelt flour
 * 15g ground flax seed 
 * 70g white flour
-* 100g buttermilk (i.e., 100% hydration)
+* 100g buttermilk or water (i.e., 100% hydration)
 * 1.5g yeast
 
 In the morning, blend in a stand mixer:
 
 * poolish
-* 75g water
+* 70g water
 * 20g ghee
 * 2g salt
-* 100-110g white flour (i.e., just enough to totally unstick from bowl after 10m)
+* 100g white flour (i.e., just enough to totally unstick from bowl after 10m)
 
 Cover dough in mixer bowl and let rise at 90F for one hour, then
 stretch and fold into a ball on clean countertop with moist
@@ -29,13 +29,13 @@ the gluten network.
 
 Cover dowgh in mixing bowl and let rise at 90F for 30 minutes with 
 [iron griddle](https://smile.amazon.com/dp/B00008GKDN), then:
-* stretch and fold dough
+* stretch and fold dough into a ball
 * split dough into four parts 
 * stretch fold and shape each part into a ball
 * Dust griddle with cornmeal and warm t0 90F
 * Dust each ball in cornmeal and place on griddle
 
-Cover griddle and let rise at 90F for 40 minutes, then:
+Cover griddle and let rise at 90F for 45 minutes, then:
 * place griddle on stove at low heat (30%)
 * cook for 15m, checking griddle for even temperatures and rotate muffins as required
 * flip muffins (bottoms will be done and barely brown)
