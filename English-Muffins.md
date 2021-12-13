@@ -35,7 +35,7 @@ Cover dowgh in mixing bowl and let rise at 90F for 30 minutes with
 * Dust griddle with cornmeal and warm t0 90F
 * Dust each ball in cornmeal and place on griddle
 
-Cover griddle and let rise at 90F for 45 minutes, then:
+Cover griddle and let rise at 90F for 45 minutes (i.e. fluffy but not floppy), then:
 * place griddle on stove at low heat (30%), positioning griddle for even temperatures (<300F)
 * cook for 15m or until bottoms are done and barely brown
 * flip muffins
