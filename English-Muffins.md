@@ -11,7 +11,7 @@ The evening before, make the poolish.  Mix thoroughly, place in covered bowl and
 * 15g spelt flour
 * 15g ground flax seed 
 * 70g white flour
-* 100g buttermilk or water (i.e., 100% hydration)
+* 100g buttermilk or water/yogurt blend (i.e., 100% hydration)
 * 1.5g yeast
 
 In the morning, blend in a stand mixer:
@@ -20,7 +20,7 @@ In the morning, blend in a stand mixer:
 * 70g water
 * 20g ghee
 * 2g salt
-* 100g white flour (i.e., just enough to totally unstick from bowl after 10m)
+* 100g white flour (i.e., just enough to totally unstick from mixer bowl after 10m)
 
 Cover dough in mixer bowl and let rise at 90F for one hour, then
 stretch and fold into a ball on clean countertop with moist
