@@ -36,19 +36,19 @@ Cover dowgh in mixing bowl and let rise at 90F for 30 minutes with
 * Dust each ball in cornmeal and place on griddle
 
 Cover griddle and let rise at 90F for 45 minutes, then:
-* place griddle on stove at low heat (30%)
-* cook for 15m, checking griddle for even temperatures and rotate muffins as required
-* flip muffins (bottoms will be done and barely brown)
-* cook for 10m, checking griddle for even temperatures and rotate muffins as required
-* flip muffins (tops will be done and barely brown)
-* turn off heat, cover and let cool as muffin insides cook
+* place griddle on stove at low heat (30%), positioning griddle for even temperatures (<300F)
+* cook for 15m or until bottoms are done and barely brown
+* flip muffins
+* cook for 10m or until bottoms are done and barely brown
+* flip muffins 
+* turn off heat and let cool on griddle so that excess moisture will evaporate
 
-Split your fluffy, tasty english muffins with a fork and toast as desired.
+Split your fluffy, tasty english muffins with a fork and toast as desired, blasting the open side with heat.
 Cover when cool and store at room temperature for a day or two if they last that long.
 
 NOTES:
 * This recipe was developed using an induction stove but other stoves will work as well as long as the heat is even. Induction stoves cool off immediately, so you may need to take the hot griddle off the stove when the muffins are done. Be sure to use largest burner. 
 * Fiercely monitor the griddle with an infrared thermometer during cooking. Shift muffins and/or griddle as required for even cooking. Thick muffins need to cook thoroughly and evenly without excessive browning.
 * The poolish provides rich taste and also allows the yeast to muliply evenly throughout. That's why you don't need a lot of yeast--it grows overnight.
-* The muffin rise of 40m is critical and ensures that the muffins are neither too thick or thin.
-* Flipping and covering the muffins at the end ensures the insides get done. Cover with a metal lid that doesn't squish the muffins.
+* The muffin rise of 45m is critical and ensures that the muffins are neither too thick or thin.
+* Maximize dough hydration without compromising gluten support. Hydration provides moist chewiness. Gluten support provides fluffy toasted crunchiness.
