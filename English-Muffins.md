@@ -36,12 +36,13 @@ Cover dowgh in mixing bowl and let rise at 90F for 30 minutes with
 * Dust each ball in cornmeal and place on griddle
 
 Cover griddle and let rise at 90F for 45 minutes (i.e. fluffy but not floppy), then:
-* place griddle on stove at low heat (30%), positioning griddle for even temperatures (<300F)
+* place griddle with muffins on stove at low heat (30%), 
+* check periodically to keep temperatures even and below 349F/176C
 * cook for 15m or until bottoms are done and barely brown
 * flip muffins
 * cook for 10m or until bottoms are done and barely brown
 * flip muffins 
-* turn off heat and let cool on griddle so that excess moisture will evaporate
+* turn off heat and let cook on cooling griddle (15-60m)
 
 Split your fluffy, tasty english muffins with a fork and toast as desired, blasting the open side with heat.
 Cover when cool and store at room temperature for a day or two if they last that long.
