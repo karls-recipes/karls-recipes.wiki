@@ -42,10 +42,11 @@ Cover griddle and let rise at 90F for 45 minutes (i.e. fluffy but not floppy), t
 * flip muffins
 * cook for 10m or until bottoms are done and barely brown
 * flip muffins 
-* turn off heat and let cook on cooling griddle (15-60m)
+* turn off heat and let cook on cooling griddle for at least an hour
 
 Split your fluffy, tasty english muffins with a fork and toast as desired, blasting the open side with heat.
-Cover when cool and store at room temperature for a day or two if they last that long.
+Cover when cool and store at room temperature for a day or two if they last that long. Day-old english muffins taste the best.
+
 
 NOTES:
 * This recipe was developed using an induction stove but other stoves will work as well as long as the heat is even. Induction stoves cool off immediately, so you may need to take the hot griddle off the stove when the muffins are done. Be sure to use largest burner. 
