@@ -1,13 +1,13 @@
 Preheat oven to 350F
 
-Blend thoroughly:
+Blend thoroughly in food processor:
 
-* 2 cups (250g) all-purpose flour (spoon & leveled)
-* 1 teaspoon baking SODA
-* 1/4 teaspoon salt
-* 1/2 teaspoon ground cinnamon
-* 1/2 cup (1 stick or 115g) unsalted butter, softened to room temperature
-* 1/2 cup (100g) packed light or dark brown sugar
+* 200g all-purpose flour
+* 4g baking SODA
+* 1.2g salt
+* 1g ground cinnamon
+* 100g ghee
+* 92g packed light or dark brown sugar
 
 Mash:
 
@@ -19,9 +19,9 @@ Mash:
 Fold together:
 * dry ingredients
 * wet ingredients
-* 3/4 cup (100g) chopped pecans or walnuts
-* chocolate chips/chunks
+* 60g chopped walnuts
+* 39g Chocolov dark chocolate (77%) bar, cut into chunks
 
 Pour into buttered and floured 9"x5" pan.
-Bake at 350F for 40m. Cover with tinfoil and bake till done (about 20m)
+Bake at 350F for 40m. Cover with tinfoil and bake till done (about 15m)
 
