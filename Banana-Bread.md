@@ -5,7 +5,7 @@ Air-fry for 8 minutes at 350F:
 
 | qty | ingredient |
 | ---: | :---- |
-| 85g | chopped walnuts
+| 85g | walnuts
 
 ### Dry Ingredients
 Blend thoroughly in food processor:
