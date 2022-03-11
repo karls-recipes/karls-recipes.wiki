@@ -5,7 +5,9 @@ Air-fry for 8 minutes at 350F:
 
 | qty | ingredient |
 | ---: | :---- |
-| 85g | walnuts
+| 85g | walnuts |
+
+Let cool and chop.
 
 ### Dry Ingredients
 Blend thoroughly in food processor:
@@ -35,7 +37,7 @@ Fold together:
 | ---: | :---- |
 | -- | dry ingredients
 | -- | wet ingredients
-| 85g | chopped walnuts
+| -- | roasted chopped walnuts
 | 39g | (Optional) Chocolov dark chocolate (77%) bar, cut into chunks
 
 ### Bake
