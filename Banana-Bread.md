@@ -41,5 +41,5 @@ Fold together:
 ### Bake
 * Pour into buttered and floured 9"x5" pan.
 * Bake at 350F for 45m. 
-* Test if done with skewer--cover with tin foil as necessary.
+* Test if done with skewer--cover with tin foil if more time is required.
 
