@@ -17,7 +17,7 @@ Blend thoroughly in food processor:
 | 4g | baking SODA |
 | 1.2g | salt |
 | 1g | ground cinnamon |
-| 100g | ghee |
+| 85g | ghee |
 | 65g | packed light or dark brown sugar |
 
 ### Wet Ingredients
