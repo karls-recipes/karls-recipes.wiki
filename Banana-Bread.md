@@ -1,5 +1,12 @@
 Preheat oven to 350F
 
+### Filler
+Air-fry for 8 minutes at 350F:
+
+| qty | ingredient |
+| ---: | :---- |
+| 85g | chopped walnuts
+
 ### Dry Ingredients
 Blend thoroughly in food processor:
 | qty | ingredient |
@@ -9,7 +16,7 @@ Blend thoroughly in food processor:
 | 1.2g | salt |
 | 1g | ground cinnamon |
 | 100g | ghee |
-| 92g | packed light or dark brown sugar |
+| 65g | packed light or dark brown sugar |
 
 ### Wet Ingredients
 Mash:
@@ -28,8 +35,8 @@ Fold together:
 | ---: | :---- |
 | -- | dry ingredients
 | -- | wet ingredients
-| 60g | chopped walnuts
-| 39g | Chocolov dark chocolate (77%) bar, cut into chunks
+| 85g | chopped walnuts
+| 39g | (Optional) Chocolov dark chocolate (77%) bar, cut into chunks
 
 ### Bake
 Pour into buttered and floured 9"x5" pan.
