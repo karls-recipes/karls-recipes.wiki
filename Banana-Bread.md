@@ -39,7 +39,7 @@ Fold together:
 | 39g | (Optional) Chocolov dark chocolate (77%) bar, cut into chunks
 
 ### Bake
-Pour into buttered and floured 9"x5" pan.
-Bake at 350F for 45m. 
-Test if done with skewer--cover with tin foil as necessary.
+* Pour into buttered and floured 9"x5" pan.
+* Bake at 350F for 45m. 
+* Test if done with skewer--cover with tin foil as necessary.
 
