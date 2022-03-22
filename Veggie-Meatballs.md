@@ -19,12 +19,11 @@ Cool.
 
 Blend fine:
 * drained garbanzo beans
-* 4g chopped dried tomatoes
-* 20g grated Jarlsberg (or Parmesan) cheese
+* 2g chopped dried tomatoes
+* 26g grated Jarlsberg (or Parmesan) cheese
 * rosemary to taste
-* 4-6g oat flakes
-* 1tsp baking powder
-* 100g minced herbs (e.g., cilantro, basil, parsley)
+* 10g garbanzo flour to absorb excess moisture
+* 50-100g minced herbs (e.g., cilantro, basil, parsley)
 
 Add and blend fine:
 * cooled browned mushrooms mix
@@ -39,6 +38,6 @@ Brown meatballs:
 
 Finish meatballs as preferred:
 * Fry other side of meatballs (hearty) OR 
-* Air fry browned meatballs 400F 8m (less oil)
+* Air fry browned meatballs 400F 7m or till done
 
 Serve with [[brown gravy]], greens and potatoes/rolls
