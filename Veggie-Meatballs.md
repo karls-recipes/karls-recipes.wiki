@@ -12,7 +12,7 @@ Add and brown
 
 Add and blend
 * 2 cloves garlic, minced
-* 1 hot pepper, minced
+* 2 slices ginger, minced
 * 2 pinches rosemary, minced
 
 Cool.
@@ -21,9 +21,8 @@ Blend fine:
 * drained garbanzo beans
 * 2g chopped dried tomatoes
 * 26g grated Jarlsberg (or Parmesan) cheese
-* rosemary to taste
-* 10g garbanzo flour to absorb excess moisture
-* 50-100g minced herbs (e.g., cilantro, basil, parsley)
+* 40-50g minced greens (e.g., kale, cilantro, mint, basil, parsley)
+* 10g garbanzo flour if needed to absorb excess moisture
 
 Add and blend fine:
 * cooled browned mushrooms mix
