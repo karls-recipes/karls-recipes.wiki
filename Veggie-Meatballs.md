@@ -21,17 +21,17 @@ Blend fine:
 * drained garbanzo beans
 * 2g chopped dried tomatoes
 * 26g grated Jarlsberg (or Parmesan) cheese
-* 40-50g minced greens (e.g., kale, cilantro, mint, basil, parsley)
-* 10g garbanzo flour if needed to absorb excess moisture
+* 50-75g minced greens (e.g., kale, cilantro, mint, basil, parsley)
+* 10g garbanzo flour or oats as needed to absorb excess moisture
 
 Add and blend fine:
 * cooled browned mushrooms mix
 * 1 egg
 
-Cover and chill 30m...
+Cover and chill 30m to allow moisture to balance...
 
 Brown meatballs:
-* Shape meatballs with two teaspoons
+* Shape meatballs with two teaspoons, or better yet, a melon baller and a teaspoon
 * Heat 40g olive oil in 8" iron pan to 330-350F
 * Brown meatball bottoms in pan
 
