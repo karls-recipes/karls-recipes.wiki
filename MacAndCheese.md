@@ -1,4 +1,5 @@
 ### Mince and sautee
+* 2T olive oil
 * 1/2 onion
 * 1oz  mushrooms
 * 2 garlic
