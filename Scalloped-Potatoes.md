@@ -24,6 +24,7 @@ Stir in:
 * 1 cup (70g) shredded fontina
 * 1/2 tsp black pepper
 * 1/2 tsp grated fresh nutmeg
+* 2 tsp Dijon mustard
 
 Bake with Instapot Air Fryer Lid at 350 for 10 minutes.
 
