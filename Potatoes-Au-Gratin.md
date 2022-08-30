@@ -28,8 +28,5 @@ Stir in:
 
 Bake with Instapot Air Fryer Lid at 350 for 10 minutes.
 
-Sprink on top:
-* 1 cup (70g) shredded romano
-
-Broil with Instapot Air Fryer Lid at 400 for 3 minutes.
+Cool to serving temperature (about 30m).
 
