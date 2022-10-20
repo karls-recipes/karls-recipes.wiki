@@ -3,16 +3,18 @@
 Soak overnight:
 
 * 100g garbanzo beans
+* water to cover
 
-Pressure cook with Instapot on high for 10m with natural release. 
+Rinse garbanzo beans and pressure cook with 
+Instapot on high for 10m with quick release. 
 
 * soaked garbanzo beans
 * 1 carrot
-* 250g water
+* 200g water
 
 In a food processor blend:
 
-* cooked garbanzo bean mix
+* cooked garbanzo beans with juice
 * 60g tahini
 * 20g lime juice
 * 3g salt
