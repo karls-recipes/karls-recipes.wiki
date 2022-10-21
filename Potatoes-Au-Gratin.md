@@ -5,8 +5,9 @@ For two adults, mix in Instapot steamer basket:
 * 5 garlic cloves, minced
 * 1tsp black pepper
 
-Cook for 1m high with quick release:
-* 1 &half; cup vegetable onion soup
+Cook for 0m (zero!) high with quick release:
+* filled steamer basket
+* 1 &half; cup vegetable onion soup (<1tsp concentrate)
 
 While waiting, shred and put aside:
 * 1 cup (70g) shredded romano
@@ -18,27 +19,31 @@ Remove strainer and save broth for sauce.
 # Sauce
 
 Make a roux in Instapot bowl:
-* 3T unsalted butter
+* 3T (42g) unsalted butter or ghee
 * 3T flour
 
 Whisk in;
 * reserved broth
-
-Stir in:
-* &frac23; of the cheese
-* 1/4 tsp grated fresh nutmeg
 * 2 tsp Dijon mustard
+* 1/4 tsp gradted fresh nutmeg
+
+Thicken and pour gravy into a separate bowl while
+you prepare the casserole.
+
+# Casserole
+In the Instapot bowl, layer in:
+
+* &frac12; of the potato mix
+* $frac12; gravy
+* &frac23; of the cheese
+* &frac12; of the potato mix
+* $frac12; gravy
+* &frac13; of the cheese
+* breadcrumbs (e.g. Panko)
 
 Bake with Instapot Air Fryer Lid at 350 for 7 minutes.
 
-Add topping:
-
-* remainder of cheese
-* breadcrumbs
-
 Broil in Instapot at 400 for 5 minutes.
 
-Cool to serving temperature (about 30m).
-
-Serve with vegetables and meatballs.
+Serve with steamed vegetables and meatballs.
 
