@@ -1,23 +1,27 @@
-### Mince and sautee
-* 2T olive oil
-* 1/2 onion
-* 1oz  mushrooms
-* 2 garlic
-* 1 jalapeno
+Mac and Cheese (Instapot with Air Fryer)
 
-### Instapot 4 minutes high (quick release)
-* 1 cup broth
-* 1.5 cups water
-* 8oz elbow macaroni
+### Pressure cook 4 minutes on high with quick-release
+* 16oz uncooked elbow macaroni
+* 3.5cu water
+* 250g minced onion
+* minced garlic
+* black pepper
 
-### Fold in with wooden spoon:
-* 127g good cheeses, grated (Gruyere+sharp cheddar)
-* 20z cream cheese
-* 1/4cup milk
+### Grate and set aside:
 
-### Mix together and top with:
+* 3cu grated sharp cheddar
+* 1cu grated romano  cheddar
+
+### Stir in
+
+* 50g ghee
+* 0.5cu milk
+* black pepper
+* 2/3 of the grated cheese
+
+### Top with
 * 1/4 cup bread crumbs
-* 1T melted butter
+* remaining grated cheese
 
 ### Airfry 4 minutes high and serve with
 * steamed broccoli
