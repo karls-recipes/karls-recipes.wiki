@@ -5,7 +5,7 @@ For two adults, mix in Instapot steamer basket:
 * 20g garlic cloves, minced
 * 1tsp black pepper
 
-Cook for 0m (zero!) high with quick release:
+Cook for 1m  high with quick release:
 * filled steamer basket
 * 1 &half; cup vegetable onion soup (<1tsp concentrate)
 
