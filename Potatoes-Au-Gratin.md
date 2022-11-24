@@ -1,8 +1,8 @@
 # Potatoes
 For two adults, mix in Instapot steamer basket:
-* 3 large potates sliced 1/4" thick
-* 1 large onion sliced in strips
-* 5 garlic cloves, minced
+* 750g white potatoes sliced 1/4" thick
+* 300g yellow onion sliced in strips
+* 20g garlic cloves, minced
 * 1tsp black pepper
 
 Cook for 0m (zero!) high with quick release:
@@ -20,12 +20,12 @@ Remove strainer and save broth for sauce.
 
 Make a roux in Instapot bowl:
 * 3T (42g) unsalted butter or ghee
-* 3T flour
+* 1T potato flour
 
 Whisk in;
 * reserved broth
-* 2 tsp Dijon mustard
 * 1/4 tsp gradted fresh nutmeg
+* (Optional) 2 tsp Dijon mustard
 
 Thicken and pour gravy into a separate bowl while
 you prepare the casserole.
