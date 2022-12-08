@@ -20,7 +20,7 @@ Remove strainer and save broth for sauce.
 
 Make a roux in Instapot bowl:
 * 3T (42g) unsalted butter or ghee
-* 1T potato flour
+* 1T (11g) potato flour
 
 Whisk in;
 * reserved broth
