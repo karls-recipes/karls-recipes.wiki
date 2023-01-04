@@ -1,1 +1,23 @@
-Welcome to the karls-recipes wiki!
+## Welcome to the karls-recipes wiki!
+
+### Current Recipes:
+
+* [[Chana-Masala]]
+* [[Curry]]
+* [[Ghee]]
+* [[Hummus]]
+* [[MacAndCheese]]
+* [[Majadara]]
+* [[Pancakes]]
+* [[Potatoes-Au-Gratin]]
+* [[Potstickers]]
+* [[RicedCauliflowerPilaf]]
+* [[Veggie-Meatballs]]
+
+### Other:
+
+* [[Banana-Bread]]
+* [[Brown-Gravy]]
+* [[Knife]]
+* [[Poolish-Dough]]
+* [[English-Muffins]]
