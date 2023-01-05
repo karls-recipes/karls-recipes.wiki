@@ -1,7 +1,7 @@
 Mac and Cheese (Instapot with Air Fryer)
 
 ### Pressure cook 4 minutes on high with quick-release
-* 8oz uncooked elbow macaroni
+* 200g uncooked elbow macaroni
 * 2.0cup water
 * 100g minced onion
 * minced garlic
@@ -9,8 +9,7 @@ Mac and Cheese (Instapot with Air Fryer)
 
 ### Grate and set aside:
 
-* 1.5cu grated sharp cheddar
-* 0.5cu grated romano cheddar
+* 120g grated sharp cheddar
 
 ### Mix together sauce:
 
@@ -20,16 +19,24 @@ Mac and Cheese (Instapot with Air Fryer)
 * grated nutmeg
 
 ### Fold in 
+
 * sauce
 * 20g ghee
 * 2/3 of the grated cheese
 
 ### Top with
-* cup bread crumbs
+
+* bread crumbs
 * remaining grated cheese
 
-### Airfry 7 minutes 350F and serve with
-* steamed broccoli
-* diced tomatoes
+### Airfry 10 minutes 350F and serve with steamed vegetables:
+
+* broccoli
+* carrots
+* tomatoes
 * peas
+
+Garnish:
+
+* minced fresh dill
 
