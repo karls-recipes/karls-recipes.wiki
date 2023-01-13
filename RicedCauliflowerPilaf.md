@@ -1,16 +1,16 @@
 ## Riced Cauliflower Pilaf
 
 
-### Boil for 8m, then strain:
+### Boil for 6m, then strain:
 
-* 1/2cup orzo
+* 200gm orzo
 * 1 litre water
 
 ### Prepare cauliflower
 
 Using pulsed food processor or just a manual grater:
 
-* 1/2 head cauliflower
+* 400g cauliflower
 
 ### Air fry at 350F for 7m in separate containers:
 
