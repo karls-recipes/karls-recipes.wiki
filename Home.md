@@ -12,7 +12,7 @@
 * [[Potatoes-Au-Gratin]]
 * [[Potstickers]]
 * [[RicedCauliflowerPilaf]]
-* [[ Sourdough ]]
+* [[Sourdough]]
 * [[Veggie-Meatballs]]
 
 ### Other:
