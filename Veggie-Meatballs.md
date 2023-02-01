@@ -7,7 +7,7 @@ Brown in dry pan on medium high
 * 226g (8oz) mushrooms, chopped
 
 Add and brown
-* 3T olive oil
+* 45g (3T) olive oil
 * 100g (1/2) onion, minced
 * 1 hot pepper, quartered
 
@@ -22,18 +22,19 @@ Blend fine:
 * drained garbanzo beans
 * 2g chopped dried tomatoes
 * 26g grated Jarlsberg (or Parmesan) cheese
-* 50-75g minced greens (e.g., green onions, cilantro, kale, mint, basil, parsley)
+* 40g minced greens (e.g., kale, green onions, cilantro, mint, basil, parsley)
 
 Add and blend fine:
 * cooled browned mushrooms mix
 * 1 egg
-* 10g garbanzo flour or oats as needed to absorb excess moisture
+* (as needed) 10g garbanzo flour or oats to absorb excess moisture
 
 Cover and chill 30m to allow moisture to balance...
 
 Brown meatballs:
-* Shape meatballs with a melon baller and a teaspoon
+* spread olive oil on melon baller to prevent sticking
 * Heat 40g olive oil in 8" iron pan to 350F
+* Shape meatballs with a melon baller and a teaspoon
 * Brown meatball bottoms in pan
 
 Finish meatballs as preferred:
