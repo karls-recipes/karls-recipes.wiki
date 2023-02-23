@@ -22,7 +22,7 @@ Mac and Cheese (Instapot with Air Fryer)
 
 * sauce
 * 20g ghee
-* 2/3 of the grated cheese
+* 1/2 of the grated cheese
 
 ### Top with
 
