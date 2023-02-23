@@ -9,14 +9,14 @@ Mac and Cheese (Instapot with Air Fryer)
 
 ### Grate and set aside:
 
-* 120g grated sharp cheddar
+* 150g grated sharp cheddar
 
 ### Mix together sauce:
 
 * 1/4cup milk
 * black pepper
 * 1tsp Dijon mustard
-* grated nutmeg
+* 2g grated nutmeg
 
 ### Fold in 
 
