@@ -4,11 +4,11 @@ Mix in glass jar:
 
 | weight | ingredient |
 | :---: | :--- |
-| 1g | previous starter (if available)
-| 25g | rye flour
-| 25g | whole wheat flour
-| 25g | all-purpose flour
-| 75g | water
+| whatever | previous starter (if available)
+| 30g | rye flour
+| 30g | whole wheat flour
+| 30g | all-purpose flour
+| 90g | water
 
 Cover starter with a loose lid and let it rest on counter till double.
 Use a rubber band around jar so you can see that the starter doubles.
@@ -17,83 +17,93 @@ If your starter is too fast, store it in the fridge to slow it down.
 Warm is fast. Cool is slow.
 
 When doubled, use 150g for baking and make a new starter using the leftover starter. 
-Take 1g of the starter to make a new starter and use the rest for baking.
 
 Sourdough starter is really tough. 
 You really can't hurt it.
 You can dry it out, freeze it, ignore it in the fridge, etc.
 But for best results, name your starter and talk to it to see how it's doing.
 
-
 ## Making sourdough bread
 
-### Step 1. Autolyse dough
+Add 6 cups water to Instapot and set it to Sous Vide at 80F.
+The Instapot will be your proofing chamber and will give
+you consistent results no matter the season.
+
+### Step 1. Autolyse dough in Instapot 
 
 Autolyse develops the gluten without kneading.
-Mix thouroughly in bowl and let sit covered for 1-3 hours:
+Mix thouroughly in bowl, cover and place in Instapot for 30m:
 
 | weight | ingredient |
 | :---: | :--- |
-| 250g | all-purpose flour
-| 10g | gluten flour
+| 250g | any flour
 | 4-7g | salt
-| 185g | water (75% hydration)
+| 200g | water (80% hydration)
+| 10g | gluten flour (as needed)
 
-When the autolyse is ready, test it.
-Wet your hands and do a few stretch-and-fold turns in the bowl.
-Feel the difference as the dough gets stretchier.
+Stretch and fold and return to bowl in Instapot for 30m.
 
 ### Step 2. Add starter 
 
-Add and mix thoroughly:
+Spray water on counter and wet hands.
+Then form dough into rectangle on counter.
 
-| weight | ingredient |
-| :---: | :--- |
-| 150g | sourdough starter |
-| 28g | butter, ghee or vegetable oil (optional) |
+Using a spatula, spread 20g of ghee warmed up to 80F 
+on top of dough rectangle.
 
-Cover and let sit for 1 hour. Moisten hands. Stretch and fold.
+Spread 150g of sourdough starter on top of ghee.
 
-Cover and let sit for 45 minutes. Moisten hands. Stretch and fold.
+Fold gently then roll into a ball and return to bowl in Instapot.
 
-Cover and let sit for 30 minutes. Moisten hands. Stretch and fold.
+### Step 3. Bulk ferment
 
-Cover and let sit for 30 minutes. Moisten hands. Stretch and fold.
+* Cover and let sit for 45 minutes in sous vide bowl in Instapot. 
+* Moisten hands and counter. Stretch and fold.  
+* Cover and let sit for 45 minutes in sous vide bowl in Instapot. 
+* Moisten hands and counter. Stretch and fold.
+* Cover and let sit for 45 minutes in sous vide bowl in Instapot. 
 
-...repeat until you notice that the bread is starting to swell...
+### Step 4. Add soft inclusions
 
-### Step 3. Shape the dough
+Inclusions can strain the gluten matrix, so we add them towards the end
+of bulk ferment.
 
-Stretch out dough onto floured surface. 
-Sprinkle raisins and walnuts. 
-Fold in three parts. 
-Roll it up into a log. 
-Shape it into a ball. 
-Dust with rice flour and put it in banneton. 
+* Moisten hands and counter. 
+* Shape dough ball into disc.
+* Add soft inclusions (e.g. soaked raisins).
+* Gently fold into a ball.
+* Cover and let sit for 30 minutes in sous vide bowl in Instapot. 
 
-### Step 4. Let rise
+### Step 5. Add sharp inclusions
 
-The dough will continue to rise. 
-Let it rise till its bigger but not yet double.
-Refrigerate till overnight or until ready to bake.
-It will still rise in the fridge for several hours.
-Also, the fridge makes the dough stiffer, which makes it easy to slice and decorate.
+Sharp inclusions can cut gluten matrix, so we add them just before
+final shaping
+
+* Dust counter and hands with rice flour
+* Shape dough ball into disc,
+* Add sharp inclusions (e.g., choopped walnuts)
+* Gental fold and shape into ball
+* Dust dough ball and banneton with rice flour
+* Place dough ball upside down in banneton
+* Cover banneton and let sit for 30-45 minutes at 80F
+
+### Step 6. Cold proof
+
+Place banneton in refrigerator top shelf to cold proof overnight. 
+The top shelf is the warmest so the dough will proof enough overnight.
 
 ### Step 5. Baking
 
-Start heating oven to 450F.
+* Sprinkle flax or sesame seeds on top of dough ball
+* Gently invert banneton onto lid of dutch oven
+* Spray dough with water. 
+* Decorate with sesame seeds. 
+* Cut artistically with wet sharp knife or razor.
+* Spray top of dutch oven with water and place over lid
+* Place dutch oven in oven
+* Bake at 450F for 30m
+* Uncover and bake for 11m
 
-Gently invert banneton onto parchment paper. 
-Spray with water. 
-Decorate with sesame seeds. 
-Cut artistically with wet sharp knife or razor.
-
-Place loaf into dutch oven. 
-Cover with lid and put into oven as it is heating up. 
-Cook for 30m. 
-Uncover and cook for 10-12m or browned to taste.
-
-Remove loaf from oven and dutch oven. 
 Cool on grill. 
 Allow to cool before cutting with a bread knife.
 
