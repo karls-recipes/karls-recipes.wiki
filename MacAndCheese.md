@@ -13,9 +13,9 @@ Mac and Cheese (Instapot with Air Fryer)
 
 ### Mix together sauce:
 
-* 1/4 cup milk
+* 60g milk
 * black pepper
-* 2 tsp Dijon mustard
+* 1.5 tsp Dijon mustard
 * 1.5g grated nutmeg
 
 ### Fold in 
@@ -29,12 +29,21 @@ Mac and Cheese (Instapot with Air Fryer)
 * remaining grated cheese
 * bread crumbs (Panko)
 
-### Airfry 10 minutes 350F and serve with steamed vegetables:
+### Airfry 10 minutes 350F
+
+### Serve with gremolata and steamed vegetabls:
+
+#### Gremolata garnish
+
+* minced parsley and/or cilantro
+* grated lemon zest
+* fresh lemon juice
+
+#### steamed vegetables:
 
 * broccoli
 * carrots
 * tomatoes
 * peas
 * minced fresh dill garnish
-
 
