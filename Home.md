@@ -9,6 +9,7 @@
 * [[MacAndCheese]]
 * [[Majadara]]
 * [[Pancakes]]
+* [[Panang Curry]]
 * [[Potatoes-Au-Gratin]]
 * [[Potstickers]]
 * [[RicedCauliflowerPilaf]]
