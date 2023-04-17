@@ -12,42 +12,30 @@ Lightly brown:
 * 20g olive oil
 * 200g minced yellow onion
 * 20g minced garlic
+* (optional) minced lemongrass
 
-Infuse:
+Stir in and cook for 2 minutes with low pressure and quick-release:
 
-* 40g red curry paste 
-
-Stir in:
-
+* 45g red curry paste 
 * 400ml low-fat coconut milk
 * 1/2 cup water
+* chopped carrots
 
-### Pressure Cook Low 
-
-* 4 minutes low pressure
-* quick-release
-
-### Cook vegetables
-
-Prepare:
+### While sauce cooks, prepare:
 
 * Red bell pepper (chopped)
 * Green beans (sliced)
 * Broccoli (chopped)
-* Tofu (cubed)
+* Firm tofu (cubed). Do not brown so that it will soak up flavor
 
-Simmer:
+### Add vegetables to sauce and simmer for 2-3 minutes
 
-* Use Saute mode 
-* 2-3 minutes
+### Turn off Instapot and stir in:
 
-### Garnish
-
-Turn off Instapot and add:
-
+* Soy sauce
+* 2 Tsp Peanut butter
+* Juice from one lime
 * Basil (chopped)
-* Fresh lime juice
-* Peanut butter
 
 ### Serve with
 
