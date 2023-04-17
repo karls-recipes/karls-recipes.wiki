@@ -36,7 +36,8 @@ Mix thouroughly in bowl, cover and place in Instapot for 30m:
 
 | weight | ingredient |
 | :---: | :--- |
-| 250g | any flour
+| 75g | all-purpose flour
+| 175 | whole grain flour
 | 4-7g | salt
 | 200g | water (80% hydration)
 | 10g | gluten flour (as needed)
@@ -57,6 +58,7 @@ Fold gently then roll into a ball and return to bowl in Instapot.
 
 ### Step 3. Bulk ferment
 
+* soak soft inclusions in water
 * Cover and let sit for 45 minutes in sous vide bowl in Instapot. 
 * Moisten hands and counter. Stretch and fold.  
 * Cover and let sit for 45 minutes in sous vide bowl in Instapot. 
@@ -104,7 +106,7 @@ The top shelf is the warmest so the dough will proof enough overnight.
 * Bake at 450F for 30m
 * Uncover and bake for 11m
 
-Cool on grill. 
+Cool on rack. 
 Allow to cool before cutting with a bread knife.
 
 Store on countertop in a bread box for 1-2 days.
