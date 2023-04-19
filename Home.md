@@ -14,6 +14,7 @@
 * [[Potstickers]]
 * [[RicedCauliflowerPilaf]]
 * [[Sourdough]]
+* [[Veggie-Lasagna]]
 * [[Veggie-Meatballs]]
 
 ### Other:
