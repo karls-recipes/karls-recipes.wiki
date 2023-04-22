@@ -11,12 +11,12 @@
 ### Oil oven-safe 5x7" pan and layer ingredients:
 
 * 1 leaf Lasagna all'Uovo (rustichella d'abruzzo)
-* 200g Sprouts Bolognese vegeterian spahetti sauce
+* 200g Sprouts Bolognese vegetarian spahetti sauce
 * 1/2 of the mix
 * 1 leaf Lasagna all'Uovo (rustichella d'abruzzo)
-* 200g Sprouts Bolognese vegeterian spahetti sauce
+* 200g Sprouts Bolognese vegetarian spahetti sauce
 * remainder of mix
-* 200g Sprouts Bolognese vegeterian spahetti sauce
+* 200g Sprouts Bolognese vegetarian spahetti sauce
 
 ### Cook in Instapot
 
