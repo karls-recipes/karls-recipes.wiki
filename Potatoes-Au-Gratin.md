@@ -7,10 +7,10 @@ For two adults, mix in Instapot steamer basket:
 
 Cook for 1m  high with quick release:
 * filled steamer basket
-* 1 &half; cup vegetable onion soup (<1tsp concentrate)
+* 1.25 cup vegetable onion soup (15g concentrate)
 
 While waiting, shred and put aside:
-* 129g shredded sharp white cheddar (e.g., Kerrygold)
+* 150g shredded sharp white cheddar (e.g., Kerrygold)
 
 Remove strainer and save broth for sauce.
 
@@ -20,10 +20,10 @@ Make a roux in Instapot bowl:
 * 3T (42g) unsalted butter or ghee
 * 1T (11g) potato flour
 
-Whisk in;
+Whisk in THOROUGHLY;
 * reserved broth
-* 1/4 tsp gradted fresh nutmeg
-* (Optional) 1 tsp Dijon mustard
+* 1/4 tsp grated fresh nutmeg
+* 10g Dijon mustard
 
 Thicken and pour gravy into a separate bowl while
 you prepare the casserole.
