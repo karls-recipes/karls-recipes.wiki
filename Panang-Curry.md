@@ -12,32 +12,43 @@ Lightly brown:
 * 20g olive oil
 * 200g minced yellow onion
 * 20g minced garlic
-* (optional) minced lemongrass
+* 20g minced lemongrass
 
 Stir in and cook for 2 minutes with low pressure and quick-release:
 
+* lemongrass leaves
 * 45g red curry paste 
 * 400ml low-fat coconut milk
-* 1/2 cup water
+* 115g water
 * chopped carrots
 
 ### While sauce cooks, prepare:
 
 * Red bell pepper (chopped)
 * Green beans (sliced)
-* Broccoli (chopped)
 * Firm tofu (cubed). Do not brown so that it will soak up flavor
+* (Optional) Broccoli (chopped)
+* (Optional) Browned cashews
 
-### Add vegetables to sauce and simmer for 2-3 minutes
+### Cook vegetables using saute mode (high, then low):
 
-### Turn off Instapot and stir in:
+* remove lemongrass leaves 
+* add green beans 
+* after 1 minute, add bell peppers and tofu
+* cook till still furm but  not crunchy
 
-* Soy sauce
-* 2 Tsp Peanut butter
-* Juice from one lime
-* Basil (chopped)
+### Turn off Instapot and prepare seasoned sauce
+
+Blend thoroughly in separate bowl:
+
+* 1/2 cup sauce from Instapot
+* 30g Soy sauce
+* 20g Peanut butter
+* 20-30g  lime/lemon juice
+
+Stir seasoned sauce back into pot
 
 ### Serve with
 
-* Browned cashews
 * Whey rice
+* (Optional) Roasted cachews
