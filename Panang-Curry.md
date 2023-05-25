@@ -49,9 +49,9 @@ Blend thoroughly in separate bowl:
 
 Stir seasoned sauce back into pot. When done, stir in:
 
-* 4g basil leaves, minced
+* 8g basil leaves, minced
 
 ### Serve with
 
 * Whey rice
-* (Optional) Roasted cachews
+* (Optional) Roasted cashews
