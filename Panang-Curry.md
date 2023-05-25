@@ -10,8 +10,9 @@ Thickness will eventually be halved.
 Lightly brown:
 
 * 20g olive oil
-* 200g minced yellow onion
+* 250g minced yellow onion
 * 20g minced garlic
+* 15g micrograted ginger
 * 20g minced lemongrass
 
 Stir in and cook for 2 minutes with low pressure and quick-release:
@@ -20,7 +21,7 @@ Stir in and cook for 2 minutes with low pressure and quick-release:
 * 45g red curry paste 
 * 400ml low-fat coconut milk
 * 115g water
-* chopped carrots
+* 100g chopped carrots
 
 ### While sauce cooks, prepare:
 
@@ -43,10 +44,12 @@ Blend thoroughly in separate bowl:
 
 * 1/2 cup sauce from Instapot
 * 30g Soy sauce
-* 20g Peanut butter
+* 30g Peanut butter
 * 20-30g  lime/lemon juice
 
-Stir seasoned sauce back into pot
+Stir seasoned sauce back into pot. When done, stir in:
+
+* 4g basil leaves, minced
 
 ### Serve with
 
