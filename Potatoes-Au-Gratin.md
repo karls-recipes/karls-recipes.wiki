@@ -33,10 +33,10 @@ In the Instapot bowl, layer in:
 
 * &frac12; of the potato mix
 * $frac12; gravy
-* &frac23; of the cheese
+* &frac12; of the cheese
 * &frac12; of the potato mix
 * $frac12; gravy
-* &frac13; of the cheese
+* &frac12; of the cheese
 * breadcrumbs (e.g. Panko)
 
 Bake with Instapot Air Fryer Lid at 350 for 10 minutes.
