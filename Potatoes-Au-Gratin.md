@@ -22,7 +22,7 @@ Make a roux in Instapot bowl:
 
 Whisk in THOROUGHLY;
 * reserved broth
-* 1/4 tsp grated fresh nutmeg
+* 0.5g grated fresh nutmeg
 * 10g Dijon mustard
 
 Thicken and pour gravy into a separate bowl while
