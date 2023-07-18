@@ -5,6 +5,10 @@
 Three hours before meal, start pressing firm tofu.
 Thickness will eventually be halved.
 
+### Rice
+
+Prepare and cook 1.5 cups brown basmati rice
+
 ### Saute in Instapot
 
 Lightly brown:
@@ -13,45 +17,45 @@ Lightly brown:
 * 250g minced yellow onion
 * 20g minced garlic
 * 15g micrograted ginger
-* 20g minced lemongrass
+* 15g micrograted lemongrass
 
 Stir in and cook for 2 minutes with low pressure and quick-release:
 
-* lemongrass leaves
-* 45g red curry paste 
-* 400ml low-fat coconut milk
+* lemongrass leaves tied in a bundle
+* 70g red curry paste 
+* 400ml coconut milk
 * 115g water
 * 100g chopped carrots
 
 ### While sauce cooks, prepare:
 
-* Red bell pepper (chopped)
 * Green beans (sliced)
+* Red bell pepper (chopped)
 * Firm tofu (cubed). Do not brown so that it will soak up flavor
+* 8g basil leaves, minced
 * (Optional) Broccoli (chopped)
-* (Optional) Browned cashews
+* (Optional) Rasted cashews
 
 ### Cook vegetables using saute mode (high, then low):
 
 * remove lemongrass leaves 
-* add green beans 
-* after 1 minute, add bell peppers and tofu
-* cook till still furm but  not crunchy
+* add green beans (cook 5 minutes)
+* add bell peppers (cook 1 minute)
 
 ### Turn off Instapot and prepare seasoned sauce
 
 Blend thoroughly in separate bowl:
 
 * 1/2 cup sauce from Instapot
-* 30g Soy sauce
+* 40g Soy sauce
 * 30g Peanut butter
-* 20-30g  lime/lemon juice
+* 20-30g lime/lemon juice
 
-Stir seasoned sauce back into pot. When done, stir in:
+Stir seasoned sauce back into pot. And add:
 
-* 8g basil leaves, minced
+* basil and tofu 
 
 ### Serve with
 
-* Whey rice
+* brown basmati rice
 * (Optional) Roasted cashews
