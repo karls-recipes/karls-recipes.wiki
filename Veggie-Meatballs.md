@@ -9,7 +9,7 @@ Brown in dry pan on medium high
 Add and brown
 * 45g (3T) olive oil
 * 100g (1/2) onion, minced
-* 1 hot pepper, quartered
+* 1 hot pepper, seeded and quartered
 
 Add and blend til fragrant
 * 2 cloves garlic, minced
@@ -38,7 +38,7 @@ Brown meatballs:
 * Brown meatball bottoms in pan
 
 Finish meatballs as preferred:
-* Low-fat: Air fry browned meatballs 400F 12m or as desired
+* Low-fat: Air fry browned meatballs 400F 10-12m or as desired
 * Hearty: Fry other side of meatballs 
 
 Store excess uncooked filling for up to 1-2 days in refrigerator.

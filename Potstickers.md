@@ -28,9 +28,9 @@ Heat 10" iron skillet to 350F on medium heat and add:
 
 Cover and cook for 10 minutes. Server with dipping sauce:
 
-* sesame oil
 * soy sauce
-* chili paste
 * rice wine vinegar
+* chili paste
+* sesame oil
 
 

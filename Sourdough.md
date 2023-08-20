@@ -36,29 +36,21 @@ Mix thouroughly in bowl, cover and place in Instapot for 30m:
 
 | weight | ingredient |
 | :---: | :--- |
-| 75g | all-purpose flour
-| 175 | whole grain flour
+| 100g | starter
+| 200g | water (71% hydration)
+| 300g | all-purpose flour
 | 4-7g | salt
-| 200g | water (80% hydration)
-| 10g | gluten flour (as needed)
 
-Stretch and fold and return to bowl in Instapot for 30m.
+Stretch and fold and return to bowl in Instapot for 45m.
+Use water or olive oil as desired to manage dough stickiness.
 
-### Step 2. Add starter 
+### Step 2. Prepare inclusions
 
-Spray water on counter and wet hands.
-Then form dough into rectangle on counter.
-
-Using a spatula, spread 20g of ghee warmed up to 80F 
-on top of dough rectangle.
-
-Spread 150g of sourdough starter on top of ghee.
-
-Fold gently then roll into a ball and return to bowl in Instapot.
+Soak soft inclusions (e.g., raisins) in a bit of water and set aside.
+Chop hard inclusions (e.g., walnuts) as desired and set aside.
 
 ### Step 3. Bulk ferment
 
-* soak soft inclusions in water
 * Cover and let sit for 45 minutes in sous vide bowl in Instapot. 
 * Moisten hands and counter. Stretch and fold.  
 * Cover and let sit for 45 minutes in sous vide bowl in Instapot. 
@@ -74,7 +66,7 @@ of bulk ferment.
 * Shape dough ball into disc.
 * Add soft inclusions (e.g. soaked raisins).
 * Gently fold into a ball.
-* Cover and let sit for 30 minutes in sous vide bowl in Instapot. 
+* Cover and let sit for 45 minutes in sous vide bowl in Instapot. 
 
 ### Step 5. Add sharp inclusions
 
