@@ -1,10 +1,5 @@
 # Panang Curry
 
-### Prepare Tofu
-
-Three hours before meal, start pressing firm tofu.
-Thickness will eventually be halved.
-
 ### Rice
 
 Prepare and cook 1.5 cups brown basmati rice
@@ -22,7 +17,7 @@ Lightly brown:
 Stir in and cook for 2 minutes with low pressure and quick-release:
 
 * lemongrass leaves tied in a bundle
-* 70g red curry paste 
+* 50g red curry paste 
 * 400ml coconut milk
 * 115g water
 * 100g chopped carrots
@@ -41,6 +36,7 @@ Stir in and cook for 2 minutes with low pressure and quick-release:
 * remove lemongrass leaves 
 * add green beans (cook 5 minutes)
 * add bell peppers (cook 1 minute)
+* diced paneer
 
 ### Turn off Instapot and prepare seasoned sauce
 
@@ -53,7 +49,7 @@ Blend thoroughly in separate bowl:
 
 Stir seasoned sauce back into pot. And add:
 
-* basil and tofu 
+* basil 
 
 ### Serve with
 
