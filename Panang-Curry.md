@@ -11,7 +11,7 @@ Lightly brown:
 * 20g olive oil
 * 250g minced yellow onion
 * 20g minced garlic
-* 15g micrograted ginger
+* 10g micrograted ginger
 
 Stir in and cook for 2 minutes with low pressure and quick-release:
 
@@ -27,7 +27,7 @@ Stir in and cook for 2 minutes with low pressure and quick-release:
 * Red bell pepper (chopped)
 * Paneer or firm tofu (cubed). 
 * Broccoli (chopped)
-* 8g basil leaves (minced)
+* 15g basil leaves (minced)
 
 ### Simmer in sauce using saute mode (high, then low):
 
