@@ -20,14 +20,26 @@
 * 40g olive oil
 * 256g minced onions
 
-When onions are golden, add and saute for 30 seconds:
+### When onions are golden, add and saute for 30 seconds:
 
 * 30g minced garlic
 * 2 bay leaves
 * 8 curry leaves
 
-Add
+### Stir together and add:
 
-* 16 oz vegetable broth
+* 2 cups water
+* 20g tomato paste
+* 20g Sautéed Onion (Better than Boullion) paste
+* drained beans
 
-###
+### Pressure cook in Instapot 
+* High for 6 minutes
+* intermittent release (middle option)
+
+### Add vegetabls and simmer
+
+* 700g fresh tomatoes (chopped)
+* simmer for 30m
+
+Server with fresh cilantro and white rice
