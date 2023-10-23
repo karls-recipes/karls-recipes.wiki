@@ -3,8 +3,7 @@
 ### Current Recipes:
 
 * [[Chana-Masala]]
-* [[Curry]]
-* [[Ghee]]
+* [[Chili]]
 * [[Hummus]]
 * [[MacAndCheese]]
 * [[Majadara]]
@@ -12,15 +11,17 @@
 * [[Panang Curry]]
 * [[Potatoes-Au-Gratin]]
 * [[Potstickers]]
-* [[RicedCauliflowerPilaf]]
 * [[Sourdough]]
-* [[Veggie-Lasagna]]
 * [[Veggie-Meatballs]]
 
 ### Other:
 
 * [[Banana-Bread]]
 * [[Brown-Gravy]]
+* [[Curry]]
+* [[English-Muffins]]
+* [[Ghee]]
 * [[Knife]]
 * [[Poolish-Dough]]
-* [[English-Muffins]]
+* [[RicedCauliflowerPilaf]]
+* [[Veggie-Lasagna]]
