@@ -56,7 +56,7 @@ you consistent results no matter the season.
 Autolyse develops the gluten without kneading.
 Mix water and all-purpose flour in bowl thoroughly till smooth.
 Then stir in whole-wheat flour, cover and place in refrigerator 
-8-30 hours.
+8-30 hours. 
 
 | weight | ingredient |
 | :---: | :--- |
@@ -66,6 +66,19 @@ Then stir in whole-wheat flour, cover and place in refrigerator
 | 100g | whole wheat (home-ground or purchaed)
 | 4-7g | salt
 | 10g | gluten flour (only needed if dough doesn't hold together)
+
+This is the "no-knead" step where the refrigerator does all the work.
+A gluten network  will form and 
+the sourdough bacteria will spread comfortably
+into all the parts of the doughball.
+
+### Step 2. Stretch and fold
+
+In this step, we'll develop the gluten network, stretching and
+folding the dough as it rises at a constant temperature.
+Stretching aligns the gluten network without breaking it.
+Folding gently incorporates large, irregular air pockets into the dough.
+The sourdough yeast will take care of the finer bubbles.
 
 Add about 1" of water to Instapot and set it for 6 hours 
 Sous Vide at 80F CUStom temperature. We use Instapot 
@@ -98,17 +111,27 @@ Invert and dry the Instapot lid and put the banneton
 on the dry lid over the Instapot. Let rise for 45m.
 1. Place in refrigerator for 10-30 hours.
 
+Refrigerating the dough allows it to grow a bit more and also
+firms up the dough so that it can be turned out for baking
+without having the air bubbles collapse.
 
-### Step 5. Baking
+### Step 3. Baking
 
+For baking, we used an upside dutch oven.
+Because we use the dutch oven upside down, make sure to use
+a dutch oven with side-handles.
+Dutch ovens with top handles won't lay flat when inverted..
+
+* Put bottom of dutch oven into oven. The hot dutch oven contributes to oven spring.
 * Set oven to 450F and start oven. You really don't need to preheat.
 * Sprinkle flax or sesame seeds on dough ball in banneton
 * Gently invert banneton onto lid of dutch oven
-* Spray dough with water
+* Spray dough with water to help crust form.
+* Let rest for 60 seconds
+* Spray dough with water to help the sesame seeds adhere
 * Decorate with sesame seeds 
 * Cut artistically with wet sharp knife or razor.
-* Spray top of dutch oven with water and place over lid
-* Place dutch oven in oven
+* When the oven reaches at least 270F, slide the dutch oven lid into the oven cover it with the heated bottom of dutch oven. 
 * Bake for 30m
 * Uncover and bake for 11m
 
