@@ -7,7 +7,6 @@ Mix dough and let rest or refrigerate for at least 30m:
 
 If necessary, prepare [[Veggie Meatball]] filling and add:
 
-
 Make potsticker wrappers:
 
 * Roll out dough into a long cylinder 
@@ -22,11 +21,16 @@ Make potstickers:
 
 Heat 10" iron skillet to 350F on medium heat and add:
 
-* 30g olive oil
+* 22g olive oil
 * 12 potstickers
 * 57g water 
 
-Cover and cook for 10 minutes. Server with dipping sauce:
+Cover and cook till done.
+The water will steam the potstickers (about 8m);
+When the water runs out, the potstickers will get crispy (about 2m).
+Cook till desired doneness.
+
+Remove from heat and serve with dipping sauce:
 
 * soy sauce
 * rice wine vinegar
