@@ -40,19 +40,22 @@ Grind to a powder:
 * 1/2 jalapeño pepper
 * 250g Butternut squash (cubed)
 * 250g Yukon Gold potatoes (cubed)
-* 142g kale (chopped)
+* 142g spinach or 67g small kale leaves (chopped)
 * 2 bay leaves
-
-Add vegetables and spices to Instapot
-and pressure cook on High@3m/quick-release.
 
 ### Simmer
 
-1. Deglaze onion mix with some broth from Instapot
-1. Add onion mix to Instapot
-1. Simmer with Sauté-Low till done
+Add to Instapot and Sauté-low for about 10m
 
-Add 1/3 cup lemon juice just before serving.
+* vegetables
+* sauteed onion mix
+* 2/3 spices
+
+when done:
+
+1. Add remaining spices
+1. Add 1/3 cup lemon juice
+
 Ladle over lemon slices in bowl and 
 serve with toasted sourdough bread, butter and jam.
 
