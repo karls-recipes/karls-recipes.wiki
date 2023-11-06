@@ -8,7 +8,7 @@ Add to Instapot bowl:
 * 5 cups water
 * 35g Sautéed Onion (Better than Boullion)
 
-Pressure cook on High@3m/quick-release.
+Pressure cook 1m on High/quick-release.
 
 While it's cooking, preparing onions, spices, etc.
 
@@ -45,16 +45,18 @@ Grind to a powder:
 
 ### Simmer
 
-Add to Instapot and Sauté-low for about 10m
+Add to Instapot and  bring to a simmer with Sauté-high.
 
 * vegetables
 * sauteed onion mix
 * 2/3 spices
 
-when done:
+Then simmer on Sauté-low for about 10m till done.
+
+### Serving
 
 1. Add remaining spices
-1. Add 1/3 cup lemon juice
+1. Add 40g lemon juice
 
 Ladle over lemon slices in bowl and 
 serve with toasted sourdough bread, butter and jam.
