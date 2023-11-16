@@ -1,30 +1,16 @@
 ## Greek Lemon Lentil Soup
 
-### Prepare Lentils
+### Brown onions
 
-Add to Instapot bowl:
+Add to Instapot:
 
-* 227g green or brown lentils
-* 5 cups water
-* 35g Sautéed Onion (Better than Boullion)
-
-Pressure cook 1m on High/quick-release.
-
-While it's cooking, preparing onions, spices, etc.
-
-### Prepare onions
-
-Add to skillet:
-
+* 22g olive oil
+* 3oz water
 * 300g yellow onion (chopped)
 * 2 ribs celery (chopped)
-* 20g garlic (minced)
-* 3oz water
-* 22g olive oil
 
-Cover and cook on medium high until water has evaporated.
-
-Turn heat down to medium and stir occasionally to prevent burning.
+Cover with glass lid and Sauté High 
+until water has evaporated and onions have browned
 
 ### Prepare Spices
 
@@ -35,29 +21,38 @@ Grind to a powder:
 * 2.5 tsp dried oregano
 * 0.5 tsp black pepper
 
-### Prepare Vegetables
+### Toast spices
 
-* 1/2 jalapeño pepper
-* 250g Butternut squash (cubed)
-* 250g Yukon Gold potatoes (cubed)
-* 142g spinach or 67g small kale leaves (chopped)
+Turn heat down to Sauté Low.
+Add and stir occasionally to prevent burning until fragrant:
+
+* 1/2 of ground spices
+* 20g garlic (minced)
+
+### Cook Lentils and  Vegetables
+
+Add to Instapot bowl:
+
+* 4 cups water
+* 100g green or brown lentils
+* 80g toor dal
+* 28g Sautéed Onion (Better than Boullion)
+* 200g Butternut squash (cubed)
+* 200g Yukon Gold potatoes (cubed)
+* 142g spinach or 67g small kale leaves (minced)
+* (optional) 1/2 jalapeño pepper
 * 2 bay leaves
+* 8 curry leaves
+
+Pressure cook 1m on High/intermittent-release (middle choice).
 
 ### Simmer
 
-Add to Instapot and  bring to a simmer with Sauté-high.
-
-* vegetables
-* sauteed onion mix
-* 2/3 spices
-
-Then simmer on Sauté-low for about 10m till done.
+Add remaining spices and cover with glass lid.
+Simmer on Sauté-low for about 10-15m till done.
 
 ### Serving
 
-1. Add remaining spices
-1. Add 40g lemon juice
-
-Ladle over lemon slices in bowl and 
+Stir in 15g lemon juice and serve with lemon wedges.
 serve with toasted sourdough bread, butter and jam.
 
