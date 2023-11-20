@@ -2,24 +2,25 @@
 
 ### Soak overnight
 
-* 240g dried beans (50% black, 25% white, 25%red)
+* 100g dried dark beans (e.g., black, red)
+* 100g dried pale beans (e.g., navy, garbanzo)
 
-### Blend in grinder
+### Saute on Hi in Instapot
+
+Sauté till golden brown:
+
+* 22g olive oil
+* 256g minced onions
+
+### Prepare spices
+
+As the onions cook, grind:
 
 * 14g coriander seeds
 * 2g cumin seeds
 * 2g paprika
 * 1g turmeric
-* <1g Indian chili powder
-* <1g Chipotle powder
-* dash of cinnamon powder
-* 3 cloves
-* 2 cardamom pods
-
-### Saute on Hi in Instapot
-
-* 22g olive oil
-* 256g minced onions
+* 1g Indian chili powder
 
 ### When onions are golden, add and saute for 30 seconds:
 
@@ -27,20 +28,29 @@
 * 2 bay leaves
 * 8 curry leaves
 
+To reduce acidity, add:
+
+* 1 chopped carrot
+* 1 stalk celery
+
 ### Stir together and add:
 
-* 1 cup vegetable broth made from Sautéed Onion (Better than Boullion) paste
+* 1 cup water
 * 14oz canned tomatoes
-* 20g tomato paste
-* drained beans
+* rinsed and drained beans
 
 ### Pressure cook in Instapot 
-* High for 6-8 minutes (larger beans need more time)
+
+* High for 6-10 minutes (larger beans need more time)
 * intermittent release (middle option)
 
-### Add vegetabls and simmer
+### Sauté sausage
 
-* 400g fresh tomatoes (chopped)
-* simmer for 30m
+Sauté 5oz plant-based chorizo for 8m over medium heat
+in 10g olive oil and stir into chili just before serving.
 
-Server with fresh cilantro and white rice
+Serve with:
+
+* cooked rice with 
+* side of minced onion/cilantro garnish.
+
