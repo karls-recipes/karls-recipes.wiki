@@ -8,7 +8,7 @@ Prepare and cook 1.5 cups brown basmati rice
 
 Lightly brown:
 
-* 20g olive oil
+* 30g olive oil
 * 250g minced yellow onion
 * 20g minced garlic
 * 10g micrograted ginger
@@ -16,40 +16,37 @@ Lightly brown:
 Stir in and cook for 2 minutes with low pressure and quick-release:
 
 * lemongrass leaves tied in a bundle
-* 40g red curry paste 
+* 30g Maesri red panang curry paste
 * 400ml coconut milk
 * 115g water
 * 100g carrots (chopped)
 * Green beans (sliced)
+* Paneer or firm tofu (cubed). 
 
 ### While sauce cooks, prepare:
 
 * Red bell pepper (chopped)
-* Paneer or firm tofu (cubed). 
 * Broccoli (chopped)
 * 15g basil leaves (minced)
 
-### Simmer in sauce using saute mode (high, then low):
+### Simmer in sauce:
 
-* remove lemongrass leaves 
-* bell peppers (cook 1 minute)
+Remove lemongrass leaves and add:
+
+* bell peppers 
 * broccoli
-* diced paneer or tofu
+* 35g Soy sauce
+* 25g Peanut butter blended with hot sauce
 
-### Turn off Instapot and prepare seasoned sauce
+Add and Sauté on Hi till sauce simmers, then turn to Lo
+and simmer till vegetables are done: 
 
-Blend thoroughly in separate bowl:
 
-* 1/2 cup sauce from Instapot
-* 30g Soy sauce
-* 20g Peanut butter
+### Turn off Instapot and stir in to taste:
+
 * 20-30g lime/lemon juice
-
-Stir seasoned sauce back into pot. And add:
-
-* basil 
+* chopped basil
 
 ### Serve with
 
 * brown basmati rice
-* (Optional) Roasted cashews
