@@ -7,7 +7,7 @@ For two adults, mix in Instapot steamer basket:
 
 Cook for 1m  high with quick release:
 * filled steamer basket
-* 1.25 cup vegetable onion soup (15g concentrate)
+* 1 cup vegetable onion soup (12g concentrate)
 
 While waiting, shred and put aside:
 * 150g shredded sharp white cheddar (e.g., Kerrygold)
@@ -18,7 +18,7 @@ Remove strainer and save broth for sauce.
 
 Make a roux in Instapot bowl:
 * 3T (42g) unsalted butter or ghee
-* 1T (11g) potato flour
+* 14g potato flour
 
 Whisk in THOROUGHLY;
 * reserved broth
