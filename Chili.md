@@ -46,11 +46,16 @@ To reduce acidity, add:
 
 ### Sauté sausage
 
-Sauté 6oz Impossible Burger 8m over medium heat
-in 10g olive oil and stir into chili just before serving.
+Sauté 6oz Impossible Burger over medium heat till brown (8m):
 
-Serve with:
+* 6oz Impossible Burger
+* 5g salt
+* 8g olive oil
 
-* cooked rice with 
+Stir into chili just before serving.
+
+### Serve with 
+
+* cooked rice
 * side of minced onion/cilantro garnish.
 
