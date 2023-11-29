@@ -10,16 +10,16 @@
 Sauté till golden brown:
 
 * 22g olive oil
-* 256g minced onions
+* 300g minced onions (reserve 50g for garnish)
 
 ### Prepare spices
 
 As the onions cook, grind:
 
 * 14g coriander seeds
+* >2g paprika
 * 2g cumin seeds
-* 2g paprika
-* 1g turmeric
+* <2g turmeric
 * 1g Indian chili powder
 
 ### When onions are golden, add and saute for 30 seconds:
@@ -30,7 +30,7 @@ As the onions cook, grind:
 
 To reduce acidity, add:
 
-* 1 chopped carrot
+* 100g chopped carrot
 * 1 stalk celery
 
 ### Stir together and add:
@@ -41,12 +41,12 @@ To reduce acidity, add:
 
 ### Pressure cook in Instapot 
 
-* High for 6-10 minutes (larger beans need more time)
+* High for 8 minutes (larger beans need more time)
 * intermittent release (middle option)
 
 ### Sauté sausage
 
-Sauté 5oz plant-based chorizo for 8m over medium heat
+Sauté 6oz Impossible Burger 8m over medium heat
 in 10g olive oil and stir into chili just before serving.
 
 Serve with:
