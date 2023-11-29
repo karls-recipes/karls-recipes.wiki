@@ -58,4 +58,5 @@ Stir into chili just before serving.
 
 * cooked rice
 * side of minced onion/cilantro garnish.
+* side of shredded cheddar cheese
 
