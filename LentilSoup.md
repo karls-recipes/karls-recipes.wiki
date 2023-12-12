@@ -4,8 +4,8 @@
 
 Add to Instapot:
 
-* 22g olive oil
-* 3oz water
+* 27g (2T) olive oil
+* 2oz water
 * 300g yellow onion (chopped)
 * 2 ribs celery (chopped)
 
@@ -14,11 +14,11 @@ until water has evaporated and onions have browned
 
 ### Prepare Spices
 
-Grind to a powder:
+Grind to a powder 11g of spices:
 
-* 1.5 tsp cumin seeds
-* 2 tsp coriander seeds
 * 2.5 tsp dried oregano
+* 2 tsp coriander seeds
+* 1.5 tsp cumin seeds
 * 0.5 tsp black pepper
 
 ### Toast spices
@@ -26,21 +26,21 @@ Grind to a powder:
 Turn heat down to Sauté Low.
 Add and stir occasionally to prevent burning until fragrant:
 
-* 1/2 of ground spices
+* 2/3 of ground spices
 * 20g garlic (minced)
+* (optional) 1/2 jalapeño pepper
 
 ### Cook Lentils and  Vegetables
 
 Add to Instapot bowl:
 
 * 4 cups water
-* 100g green or brown lentils
-* 80g toor dal
+* 150g green or brown lentils
+* 30g toor dal
 * 28g Sautéed Onion (Better than Boullion)
 * 200g Butternut squash (cubed)
 * 200g Yukon Gold potatoes (cubed)
 * 142g spinach or 67g small kale leaves (minced)
-* (optional) 1/2 jalapeño pepper
 * 2 bay leaves
 * 8 curry leaves
 
@@ -53,6 +53,6 @@ Simmer on Sauté-low for about 10-15m till done.
 
 ### Serving
 
-Stir in 15g lemon juice and serve with lemon wedges.
-serve with toasted sourdough bread, butter and jam.
+Stir in 17g lemon juice and serve with lemon wedges.
+serve with toasted sourdough bread, butter and jam or brown rice.
 
