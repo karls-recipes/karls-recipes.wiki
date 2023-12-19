@@ -8,8 +8,8 @@
 
 Add to Instapot:
 
-* 1.5 cups brown basmati rice
-* 2.25 cups water
+* 10floz cups brown basmati rice
+* 15floz cups water
 
 Pressure-cook High for 5m with intermittent release
 
@@ -18,8 +18,9 @@ Pressure-cook High for 5m with intermittent release
 Add to Instapot and cover with glass lid. Sautée High till brown:
 
 * 30g olive oil
-* 56g water
+* 2floz water
 * 300g minced yellow onion
+* 60g sliced mushrooms
 
 Grind dry spices:
 
@@ -36,9 +37,9 @@ Turn heat to Lo and add:
 
 Sautée till fragrant
 
+### Pressure Cook
 
 Add wet ingredients to Instapot:
-
 
 * lemongrass leaves tied in a bundle
 * 30g Maesri red panang curry paste
@@ -49,7 +50,7 @@ Add wet ingredients to Instapot:
 
 Pressure cook High for 5m with intermittent-release:
 
-### While sauce cooks, prepare:
+### While stew cooks, prepare:
 
 * Broccoli (chopped)
 * 15g basil leaves (minced)
