@@ -16,10 +16,9 @@ Sauté till golden brown:
 
 As the onions cook, grind:
 
-* 14g coriander seeds
-* >2g paprika
+* 10g coriander seeds
+* 4g turmeric
 * 2g cumin seeds
-* <2g turmeric
 * 1g Indian chili powder
 
 ### When onions are golden, add and saute for 30 seconds:

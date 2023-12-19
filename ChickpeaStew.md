@@ -24,16 +24,18 @@ Add to Instapot and cover with glass lid. Sautée High till brown:
 
 Grind dry spices:
 
-* 10g turmeric
+* 4g turmeric
+* 8g coriander
+* 2g cumin
 * black pepper
-* cumin
-* coriander
+* Indian red chili powder
 
 Turn heat to Lo and add:
 
 * 20g minced garlic
-* 10g micrograted ginger
+* 6g minced ginger
 * 1/2 ground spices
+* 8 curry leaves
 
 Sautée till fragrant
 
@@ -42,35 +44,19 @@ Sautée till fragrant
 Add wet ingredients to Instapot:
 
 * lemongrass leaves tied in a bundle
-* 30g Maesri red panang curry paste
-* 400ml coconut milk
+* 25g Better than Boullion Sautéed Onion 
 * 115g water
+* 400ml coconut milk
 * 100g carrots
 * Drained garbanzo beans
 
 Pressure cook High for 5m with intermittent-release:
 
-### While stew cooks, prepare:
-
-* Broccoli (chopped)
-* 15g basil leaves (minced)
-
-### Simmer in sauce:
+### Add Vegetables
 
 Remove lemongrass leaves and add:
 
-* broccoli
-* 35g Soy sauce
-* 25g Peanut butter blended with hot sauce
+* 20g frozen green beans
 
-Add and Sauté on Hi till sauce simmers, then turn to Lo
-and simmer till vegetables are done: 
+Sauté on Lo till done.
 
-### Turn off Instapot and stir in to taste:
-
-* 20-30g lime/lemon juice
-* chopped basil
-
-### Serve with
-
-* brown basmati rice
