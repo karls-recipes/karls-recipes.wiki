@@ -4,7 +4,7 @@
 
 * [[Chana-Masala]]
 * [[Chili]]
-* [[Curts Chili Paste]]
+* [[Curts_Chili_Paste]]
 * [[Hummus]]
 * [[MacAndCheese]]
 * [[Majadara]]
