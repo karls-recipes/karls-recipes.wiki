@@ -2,8 +2,7 @@
 
 ### Soak overnight
 
-* 100g dried dark beans (e.g., black, red)
-* 100g dried pale beans (e.g., navy, garbanzo)
+* 200g red kidney beans (or 50/50 black/white beans)
 
 ### Saute on Hi in Instapot
 
@@ -16,16 +15,16 @@ Sauté till golden brown:
 
 As the onions cook, grind:
 
-* 10g coriander seeds
+* 8g coriander seeds
+* 6g cumin seeds
 * 4g turmeric
-* 2g cumin seeds
-* 1g Indian chili powder
 
 ### When onions are golden, add and saute for 30 seconds:
 
 * 30g minced garlic
 * 2 bay leaves
 * 8 curry leaves
+* ground spices
 
 To reduce acidity, add:
 
@@ -37,6 +36,7 @@ To reduce acidity, add:
 * 1 cup water
 * 14oz canned tomatoes
 * rinsed and drained beans
+* 100g [[Curts Chili Paste]]
 
 ### Pressure cook in Instapot 
 

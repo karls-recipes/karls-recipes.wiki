@@ -6,7 +6,7 @@ Add to Instapot:
 
 * 27g (2T) olive oil
 * 2oz water
-* 300g yellow onion (chopped)
+* 250g yellow onion (chopped)
 * 2 ribs celery (chopped)
 
 Cover with glass lid and Sauté High 
@@ -20,6 +20,7 @@ Grind to a powder 11g of spices:
 * 2 tsp coriander seeds
 * 1.5 tsp cumin seeds
 * 0.5 tsp black pepper
+* (Optional) Lal Mirch (Indian chili powder)
 
 ### Toast spices
 
@@ -34,7 +35,7 @@ Add and stir occasionally to prevent burning until fragrant:
 
 Add to Instapot bowl:
 
-* 4 cups water
+* 4 cups boiling water
 * 150g green or brown lentils
 * 30g toor dal
 * 28g Sautéed Onion (Better than Boullion)
@@ -44,12 +45,13 @@ Add to Instapot bowl:
 * 2 bay leaves
 * 8 curry leaves
 
-Pressure cook 1m on High/intermittent-release (middle choice).
+Pressure cook 1m on High with 6m intermittent-release 
+followed by instant release.
 
 ### Simmer
 
 Add remaining spices and cover with glass lid.
-Simmer on Sauté-low for about 10-15m till done.
+Simmer on Sauté-low for about 3m till done.
 
 ### Serving
 

@@ -28,7 +28,7 @@ Grind dry spices:
 * 8g coriander
 * 2g cumin
 * black pepper
-* (SPICY!) Indian red chili powder
+* (OPTIONAL DANGER!) Indian red chili powder
 
 Turn heat to Lo and add:
 
