@@ -17,6 +17,7 @@ As the onions cook, grind:
 
 * 8g coriander seeds
 * 6g cumin seeds
+* 6g paprika
 * 4g turmeric
 
 ### When onions are golden, add and saute for 30 seconds:
@@ -40,8 +41,8 @@ To reduce acidity, add:
 
 ### Pressure cook in Instapot 
 
-* High for 8 minutes (larger beans need more time)
-* intermittent release (middle option)
+* High for 10 minutes (kidney beans)
+* natural release 
 
 ### Sauté sausage
 
