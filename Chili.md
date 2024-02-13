@@ -9,7 +9,7 @@
 Sauté till golden brown:
 
 * 22g olive oil
-* 300g minced onions (reserve 50g for garnish)
+* 350g minced onions (reserve 50g for garnish)
 
 ### Prepare spices
 
@@ -39,10 +39,9 @@ To reduce acidity, add:
 * rinsed and drained beans
 * 80g [[Curts_Chili_Paste]]
 
-### Pressure cook in Instapot 
+Pressure cook HIGH in Instapot for 15 minutes
 
-* High for 10 minutes (kidney beans)
-* natural release 
+* intermittent release (5m)
 
 ### Sauté sausage
 

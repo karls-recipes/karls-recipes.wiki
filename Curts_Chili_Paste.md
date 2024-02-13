@@ -8,18 +8,26 @@ Remove seeds and stem:
 * 3 Chile California
 * 3 ? Chile
 
-Toast chiles in a pan till they have a nutty aroma
+### Toast chilis Instapot Air Fryer
 
-### Make sauce
+Chop chilis into large chunks and place in grill basket
+for Instapot Air Fryer.
+Air fry at 350F for 2 minutes or until chilis have a nutty aroma.
 
-Simmer in a saucepan on medium/medium-high:
+NOTE: You can also just toast them gently in a skillet on low-medium heat
 
-* 4 cups water
-* 3t Sautéed Onion Better than Boullion
-* 2 canned chipotle peppers in adobo sauce (Herdez)
-* 2t adobo sauce from chipotle peppers
 
-Cook till tender (about 10m)
+### Pressure Cook Instapat Max
+
+Remove grilling basket and add the following to Instapot bowl:
+
+* toasted chilis
+* 4 cups boiling water
+* 56g Sautéed Onion Better than Boullion
+* 2 canned chipotle peppers in adobo sauce (Herdez, Embasa, etc.)
+* 8g adobo sauce from chipotle peppers
+
+Pressure cook Low for 1m quick-release (or simmer till tender for about 10m).
 
 ### Blend
 
@@ -29,4 +37,4 @@ Cook till tender (about 10m)
 1. Cover with towel to prevent hot splashes
 1. Pulse blender until a paste forms.
 
-Store in 1 quart mason jar, refrigerated.
+Store in 8oz mason jars, frozen.
