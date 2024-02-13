@@ -37,7 +37,7 @@ To reduce acidity, add:
 * 1 cup water
 * 14oz canned tomatoes
 * rinsed and drained beans
-* 80g [[Curts_Chili_Paste]]
+* 140g [[Curts_Chili_Paste]]
 
 Pressure cook HIGH in Instapot for 15 minutes
 

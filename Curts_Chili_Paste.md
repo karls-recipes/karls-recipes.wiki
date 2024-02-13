@@ -2,11 +2,15 @@
 
 ### Prepare chilis
 
-Remove seeds and stem:
+Remove seeds and stem 6-8 dried chilis from different varieties.
+Three varieties are fine. Here are some choices:
 
-* 2 Chile de Arbol
-* 3 Chile California
-* 3 ? Chile
+* Chile Ancho
+* Chile Guajillo
+* Chile New Mexico
+* Chile de Arbol
+* Chile California
+* etc.
 
 ### Toast chilis Instapot Air Fryer
 
