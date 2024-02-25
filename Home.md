@@ -2,9 +2,9 @@
 
 ### Current Recipes:
 
-* [[Chana-Masala]]
 * [[Chili]]
 * [[Curts_Chili_Paste]]
+* [[Chili_Oil]]
 * [[Hummus]]
 * [[MacAndCheese]]
 * [[Majadara]]
@@ -17,6 +17,7 @@
 
 ### Other:
 
+* [[Chana-Masala]]
 * [[Banana-Bread]]
 * [[Brown-Gravy]]
 * [[Curry]]
