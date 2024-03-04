@@ -1,6 +1,6 @@
 ## Sourdough starter
 
-### Prepare starter flour
+### Starter flour
 
 Blend together and store a mixture of flour that
 represents the variety of breads you intend to make.
@@ -9,9 +9,8 @@ the variety of grains and be prepared for whatever you make.
 
 | Portion | Ingredient |
 | :---: | :--- |
-| 1/3 | rye flour
-| 1/3 | whole wheat flour
-| 1/3 | all-purpose flour
+| 1/2 | rye flour
+| 1/2 | whole grain flour
 
 ### Prepare starter
 
@@ -24,7 +23,7 @@ Mix in glass jar:
 | :---: | :--- |
 | whatever | previous starter (if available)
 | 60g | starter flour
-| 60g | water
+| 65g | water
 
 Use a rubber band around jar so you can see how the starter rises.
 Cover starter with a loose lid and let it rest on counter till 
@@ -54,19 +53,28 @@ you consistent results no matter the season.
 ### Step 1. Autolyse dough 
 
 Autolyse develops the gluten without kneading.
-Mix water and all-purpose flour in bowl thoroughly till smooth.
-Then stir in whole-wheat flour, cover and place in refrigerator 
-8-30 hours. 
+Add to bowl and stir thoroughly:
 
 | weight | ingredient |
 | :---: | :--- |
-| 100g | starter
-| 200g | water (71% hydration)
-| 200g | all-purpose flour
-| 100g | whole wheat (home-ground or purchaed)
-| 4-7g | salt
-| 10g | gluten flour (only needed if dough doesn't hold together)
+| 250g | water (71% hydration)
+| 125g | starter
+| 8g | salt
+| 125g | all-purpose flour
 
+Grind wheat flour in Mock Mill on finest setting.
+
+| weight | ingredient |
+| 250g | whole wheat (home-ground or purchaed)
+
+We now strain the newly ground flour to spearate the bran,
+which impedes bubble formation.
+Strain ground flour into bowl wiht other ingredients.
+Regrind strained bran.
+Strain reground bran again into same bowl, reserving strained away bran.
+
+Fold in strained flowr, mixing thoroughly till smooth.
+Cover bowl and place in refrigerator overnight.
 This is the "no-knead" step where the refrigerator does all the work.
 A gluten network  will form and 
 the sourdough bacteria will spread comfortably
@@ -80,36 +88,30 @@ Stretching aligns the gluten network without breaking it.
 Folding gently incorporates large, irregular air pockets into the dough.
 The sourdough yeast will take care of the finer bubbles.
 
-Add about 1" of water to Instapot and set it for 6 hours 
-Sous Vide at 80F CUStom temperature. We use Instapot 
+Add about 1" of water to Instapot and set it for 3 hours 
+Yogurt at 80F Custom temperature. We use Instapot 
 to get the same result no matter the season.
 
-1. Take bowl with dough from refrigerator and 
-put it in the Instapot warm bath. Let rise for 45m.
-Drizzle some olive oil on counter and your hands to handle the dough.
-Although most recipes call for wet hands, olive oil
-does the same job, adds flavor and isn't as finicky as water.
-Stretch and fold dough the return to bowl, cover and place
-bowl in Instapot water bath. 
-Cover Instapot with glass lid to maintain temperature.
+1. Take bowl with dough from refrigerator 
+1. Wet hands and stretch and fold in bowl
+1. Cover bowl and place in the Instapot warm bath
+1. Cover with glass Instapot lid and let rise 30m
+1. Stretch and fold in bowl and return to Instapot for 30m.
 
-1. Stretch and fold and return covered bowl to Instapot for 45m.
-1. Stretch and fold and return covered bowl to Instapot for 45m.
-1. At this point you can add in soft inclusions such as soaked raisins.
-If you add inclusions, stretch out the dough on the counter to
-make a 10" thick disk. Add inclusions and tri-fold to center
-to capture inclusions. Repeat tri-fold to center. 
-Return to coverd bowl and let rise in Instapot for 45m.
-1. At this point you can add sharp inclusions such as chopped walnuts.
-We add them last to minimize damage to the gluten network.
-Fold in inclusions as for previous step, but use rice flour
-to prevent sticking.
-Dust a round banneton with rice flour.
-Gently turn the dough ball into the banneton 
-so that the top is on the bottom.
-Invert and dry the Instapot lid and put the banneton
-on the dry lid over the Instapot. Let rise for 45m.
-1. Place in refrigerator for 10-30 hours.
+At this point the dough is becoming bubble and we need to be more gentle.
+Begin each of the following steps by sprinkling some of the reserved bran
+on the counter or dough mat. 
+The bran keeps the dough from sticking and will gently rejoin the dough.
+Make sure to use all the bran by the end.
+Note that we add inclusions as late as possible in the
+process so that bubbles can develop properly.
+
+1. Stretch and fold and return to Instapot for 30m.
+1. Stretch and fold and return to Instapot for 30m.
+1. Stretch dough and add soaked inclusions (e.g., raisins). Fold and return to Instapot for 30m.
+1. Stretch dough and add sharp inclusions (e.g., walnuts). Fold and return to Instapot for 30m.
+1. Shape dough into tea towel placed in banneton. 
+1. Cover and regrigerate overnite.
 
 Refrigerating the dough allows it to grow a bit more and also
 firms up the dough so that it can be turned out for baking
@@ -122,20 +124,25 @@ Because we use the dutch oven upside down, make sure to use
 a dutch oven with side-handles.
 Dutch ovens with top handles won't lay flat when inverted..
 
-* Put bottom of dutch oven into oven. The hot dutch oven contributes to oven spring.
-* Set oven to 450F and start oven. You really don't need to preheat.
-* Sprinkle flax or sesame seeds on dough ball in banneton
-* Gently invert banneton onto lid of dutch oven
-* Spray dough with water to help crust form.
-* Let rest for 60 seconds
-* Spray dough with water to help the sesame seeds adhere
-* Decorate with sesame seeds 
-* Cut artistically with wet sharp knife or razor.
-* When the oven reaches at least 270F, slide the dutch oven lid into the oven cover it with the heated bottom of dutch oven. 
-* Bake for 30m
-* Uncover and bake for 11m
+Preheat dutch oven
 
-Cool on rack. 
-Allow to cool before cutting with a bread knife.
+* Put dutch oven into oven. 
+* Set oven to 450F and start oven. 
+
+When oven reaches 450F:
+
+* Sprinkle flax or sesame seeds on dough ball in banneton
+* Invert douch onto a strip of parchment paper for handling
+* Remove heated lid of dutch oven
+* Hold dough by parchment paper and lower it carefully onto heated lid of dutch oven
+* Score dough with razor blade or scissors
+* Spray dough with water to help sesame seeds adhere
+* Decorate with sesame seeds spray with water again
+* Cover dutch oven with heated bottom and return to oven
+* Bake for 30m
+* Uncover and bake for 9m
+
+Cool on rack for an hour. 
+Cutting with sharp knife or serrated bread knife
 
 Store on countertop in a bread box for 1-2 days.
