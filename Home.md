@@ -4,6 +4,7 @@
 
 * [[Chili]]
 * [[Curts_Chili_Paste]]
+* [[Chana-Masala}}
 * [[Chili_Oil]]
 * [[Hummus]]
 * [[MacAndCheese]]
@@ -17,7 +18,6 @@
 
 ### Other:
 
-* [[Chana-Masala]]
 * [[Banana-Bread]]
 * [[Brown-Gravy]]
 * [[Curry]]
