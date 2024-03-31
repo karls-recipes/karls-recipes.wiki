@@ -23,7 +23,7 @@ Mix in glass jar:
 | :---: | :--- |
 | whatever | previous starter (if available)
 | 60g | starter flour
-| 65g | water
+| 70g | water (117% hydration because of whole wheat)
 
 Use a rubber band around jar so you can see how the starter rises.
 Cover starter with a loose lid and let it rest on counter till 
@@ -31,7 +31,7 @@ the 1/4 of the starter is above the rubber band.
 Doubling depends on temperature, and this will take 1-3 days. 
 Store starter in the refrigerator for several days until it doubles.
 
-When doubled, use 100g for baking and make a new starter 
+When doubled, use 125g for baking and make a new starter 
 using the leftover starter. 
 
 Sourdough starter is really tough. 
@@ -57,7 +57,7 @@ Add to bowl and stir thoroughly:
 
 | weight | ingredient |
 | :---: | :--- |
-| 250g | water (71% hydration)
+| 275g | water (79% hydration)
 | 125g | starter
 | 8g | salt
 | 125g | all-purpose flour
@@ -67,15 +67,14 @@ Grind wheat flour in Mock Mill on finest setting.
 | weight | ingredient |
 | 250g | whole wheat (home-ground or purchaed)
 
-We now strain the newly ground flour to spearate the bran,
-which impedes bubble formation.
-Strain ground flour into bowl wiht other ingredients.
-Regrind strained bran.
-Strain reground bran again into same bowl, reserving strained away bran.
+Bran impedes bubble formation, so we need to strain it out.
 
-Fold in strained flowr, mixing thoroughly till smooth.
+1. Strain ground flour into bowl with other ingredients and mix
+1. Regrind strained bran.
+1. Strain reground bran again into same bowl and mix
+1. Rreserve strained bran (about 45g)
+
 Cover bowl and place in refrigerator overnight.
-This is the "no-knead" step where the refrigerator does all the work.
 A gluten network  will form and 
 the sourdough bacteria will spread comfortably
 into all the parts of the doughball.
@@ -108,14 +107,21 @@ process so that bubbles can develop properly.
 
 1. Stretch and fold and return to Instapot for 30m.
 1. Stretch and fold and return to Instapot for 30m.
-1. Stretch dough and add soaked inclusions (e.g., raisins). Fold and return to Instapot for 30m.
-1. Stretch dough and add sharp inclusions (e.g., walnuts). Fold and return to Instapot for 30m.
-1. Shape dough into tea towel placed in banneton. 
-1. Cover and regrigerate overnite.
+1. Stretch dough and add soaked inclusions (e.g., raisins). 
+1. Fold dough into a boule
+1. Cover and refrigerate overnight
 
 Refrigerating the dough allows it to grow a bit more and also
 firms up the dough so that it can be turned out for baking
 without having the air bubbles collapse.
+
+
+### Step 3. Shape dough
+
+1. Stretch dough and add sharp inclusions (e.g., walnuts).
+1. Shape dough into boule
+1. Invert boule onto cotton handkerchief and place in banneton. 
+1. Let rest for one hour
 
 ### Step 3. Baking
 
@@ -127,15 +133,13 @@ Dutch ovens with top handles won't lay flat when inverted..
 Preheat dutch oven
 
 * Put dutch oven into oven. 
-* Set oven to 450F and start oven. 
+* Preheat oven to 450F (about 15m)
 
-When oven reaches 450F:
-
-* Sprinkle flax or sesame seeds on dough ball in banneton
-* Invert douch onto a strip of parchment paper for handling
+* Cover banneton with a strip of parhment paper
+* Invert dough onto parchment paper 
+* Score dough with razor blade or scissors
 * Remove heated lid of dutch oven
 * Hold dough by parchment paper and lower it carefully onto heated lid of dutch oven
-* Score dough with razor blade or scissors
 * Spray dough with water to help sesame seeds adhere
 * Decorate with sesame seeds spray with water again
 * Cover dutch oven with heated bottom and return to oven
