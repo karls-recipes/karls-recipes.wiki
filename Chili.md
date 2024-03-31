@@ -2,7 +2,7 @@
 
 ### Soak overnight
 
-* 200g red kidney beans (or 50/50 black/white beans)
+* 150g red kidney beans (or 50/50 black/white beans)
 
 ### Saute on Hi in Instapot
 
