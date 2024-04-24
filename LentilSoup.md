@@ -5,9 +5,9 @@
 Add to Instapot:
 
 * 27g (2T) olive oil
+* 14g (1T) chili oil
 * 2oz water
 * 250g yellow onion (chopped)
-* 2 ribs celery (chopped)
 
 Cover with glass lid and Sauté High 
 until water has evaporated and onions have browned
@@ -20,7 +20,7 @@ Grind to a powder 11g of spices:
 * 2 tsp coriander seeds
 * 1.5 tsp cumin seeds
 * 0.5 tsp black pepper
-* (Optional) Lal Mirch (Indian chili powder)
+* <0.25 tsp gochujang powder
 
 ### Toast spices
 
@@ -29,20 +29,18 @@ Add and stir occasionally to prevent burning until fragrant:
 
 * 2/3 of ground spices
 * 20g garlic (minced)
-* (optional) 1/2 jalapeño pepper
+* 2 ribs celery (chopped)
 
 ### Cook Lentils and  Vegetables
 
 Add to Instapot bowl:
 
 * 4 cups boiling water
-* 150g green or brown lentils
+* 120g green or brown lentils
 * 30g toor dal
+* 30g mung dal
 * 28g Sautéed Onion (Better than Boullion)
-* 200g Butternut squash (cubed)
-* 200g Yukon Gold potatoes (cubed)
-* 142g spinach or 67g small kale leaves (minced)
-* 2 bay leaves
+* 350g Butternut squash (cubed)
 * 8 curry leaves
 
 Pressure cook 1m on High with 6m intermittent-release 
@@ -50,11 +48,18 @@ followed by instant release.
 
 ### Simmer
 
-Add remaining spices and cover with glass lid.
-Simmer on Sauté-low for about 3m till done.
+Stir in:
+
+* 142g spinach or 67g small kale leaves (minced)
+* remaining spices
+
+Cook till greens are done to desired preference (0-1m)
 
 ### Serving
 
 Stir in 17g lemon juice and serve with lemon wedges.
-serve with toasted sourdough bread, butter and jam or brown rice.
+serve with:
+
+* brown rice with cilantro garnish, squeeze of lemon, sliced fresh tomato and a pat of butter
+* toasted sourdough bread, butter and jam
 
