@@ -14,13 +14,13 @@ until water has evaporated and onions have browned
 
 ### Prepare Spices
 
-Grind to a powder 11g of spices:
+Grind spices to a powder:
 
-* 2.5 tsp dried oregano
-* 2 tsp coriander seeds
-* 1.5 tsp cumin seeds
-* 0.5 tsp black pepper
-* <0.25 tsp gochujang powder
+* 2.5g dried oregano
+* 2g coriander seeds
+* 1.5g cumin seeds
+* 0.5g tsp black pepper
+* <0.25g gochujang powder
 
 ### Toast spices
 
@@ -28,7 +28,7 @@ Turn heat down to Sauté Low.
 Add and stir occasionally to prevent burning until fragrant:
 
 * 2/3 of ground spices
-* 20g garlic (minced)
+* 25g garlic (minced)
 * 2 ribs celery (chopped)
 
 ### Cook Lentils and  Vegetables
@@ -39,8 +39,8 @@ Add to Instapot bowl:
 * 120g green or brown lentils
 * 30g toor dal
 * 30g mung dal
-* 28g Sautéed Onion (Better than Boullion)
-* 350g Butternut squash (cubed)
+* 30g Sautéed Onion (Better than Boullion)
+* 300g yam (cubed in 17mm chunks)
 * 8 curry leaves
 
 Pressure cook 1m on High with 6m intermittent-release 
