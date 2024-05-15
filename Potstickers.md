@@ -21,7 +21,7 @@ Make potstickers:
 
 Heat 10" iron skillet to 350F on medium heat and add:
 
-* 22g olive oil
+* 22g [[Chili_Oil]]
 * 12 potstickers
 * 57g water 
 

@@ -7,9 +7,9 @@ Brown in dry pan on medium high
 * 226g (8oz) mushrooms, chopped
 
 Add and brown
-* 45g (3T) olive oil
+* 15g olive oil
+* 15g [[Chili_Oil]]
 * 100g (1/2) onion, minced
-* 1 hot pepper, seeded and quartered
 
 Add and blend til fragrant
 * 2 cloves garlic, minced
@@ -21,8 +21,8 @@ Cool.
 Blend fine:
 * drained garbanzo beans
 * 2g chopped dried tomatoes
-* 26g grated Jarlsberg (or Parmesan) cheese
-* 40g minced greens (e.g., kale, green onions, cilantro, mint, basil, parsley)
+* 35g grated Jarlsberg cheese
+* 40g minced greens (e.g., cabbage, spinach, etc.)
 
 Add and blend fine:
 * cooled browned mushrooms mix
