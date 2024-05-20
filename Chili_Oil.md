@@ -3,7 +3,7 @@
 ### Prepare oil
 Heat in saucepan on medium heat to 212F
 
-* 200g avocado oil 
+* 250g avocado oil 
 
 ### Prepare ingredients
 
@@ -11,18 +11,17 @@ Slow infusers:
 
 * 200g onion, sliced
 * 1-3 fresh hot peppers, sliced
-* 10-20g Go-Chu-Jang powder
+* 20g Go-Chu-Jang powder
 * 1 star anise
 * 1 cinnamon stick
 
 Quick infusers:
 * 20g garlic, minced
 * 10g ginger, minced
-* 6g salt
 
 ### Simmer
 
-Add slow infusers to saucepan and simmer for 10m. 
+Add slow infusers to saucepan and simmer for 15m. 
 Adjust heat to keep temperature 200-212F 
 (although evaporation of water from wet ingredients should do that).
 
