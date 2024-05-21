@@ -1,49 +1,3 @@
-## Sourdough starter
-
-### Starter flour
-
-Blend together and store a mixture of flour that
-represents the variety of breads you intend to make.
-Over time, your sourdough culture will adapt to
-the variety of grains and be prepared for whatever you make.
-
-| Portion | Ingredient |
-| :---: | :--- |
-| 1/2 | rye flour
-| 1/2 | whole grain flour
-
-### Prepare starter
-
-See YouTube for how to make your first starter. 
-Once you have a starter, life gets simpler...
-
-Mix in glass jar:
-
-| weight | ingredient |
-| :---: | :--- |
-| whatever | previous starter (if available)
-| 60g | starter flour
-| 70g | water (117% hydration because of whole wheat)
-
-Use a rubber band around jar so you can see how the starter rises.
-Cover starter with a loose lid and let it rest on counter till 
-the 1/4 of the starter is above the rubber band.
-Doubling depends on temperature, and this will take 1-3 days. 
-Store starter in the refrigerator for several days until it doubles.
-
-When doubled, use 125g for baking and make a new starter 
-using the leftover starter. 
-
-Sourdough starter is really tough. 
-You really can't hurt it.
-You can dry it out, freeze it, ignore it in the fridge, etc.
-But for best results, name your starter and talk to it to see how it's doing.
-Most sourdough recipes have you regularly discard a portion 
-of the starter, but that's not necessary if you bake sourdough
-regularly..
-If you make sourdough regularly, you won't need to discard any.
-If you don't make sourdough regularly, dry or freeze your starter.
-
 ## Making sourdough bread
 
 Add 6 cups water to Instapot and set it to Sous Vide at 80F.
@@ -58,14 +12,16 @@ Add to bowl and stir thoroughly:
 | weight | ingredient |
 | :---: | :--- |
 | 275g | water (79% hydration)
-| 125g | starter
+| 125g | starter (see below)
 | 8g | salt
 | 125g | all-purpose flour
 
 Grind wheat flour in Mock Mill on finest setting.
 
 | weight | ingredient |
-| 250g | whole wheat (home-ground or purchaed)
+| 125g | rye 
+| 63g | einkorn
+| 62g | spelt
 
 Bran impedes bubble formation, so we need to strain it out.
 
@@ -150,3 +106,50 @@ Cool on rack for an hour.
 Cutting with sharp knife or serrated bread knife
 
 Store on countertop in a bread box for 1-2 days.
+
+## Sourdough starter
+
+### Starter flour
+
+Blend together and store a mixture of flour that
+represents the variety of breads you intend to make.
+Over time, your sourdough culture will adapt to
+the variety of grains and be prepared for whatever you make.
+
+| Portion | Ingredient |
+| :---: | :--- |
+| 1/2 | rye flour
+| 1/2 | whole grain flour (e.g., rye/spelt/einkorn @ 2:1:1
+
+### Prepare starter
+
+See YouTube for how to make your first starter. 
+Once you have a starter, life gets simpler...
+
+Mix in glass jar:
+
+| weight | ingredient |
+| :---: | :--- |
+| whatever | previous starter (if available)
+| 60g | starter flour
+| 70g | water (117% hydration because of whole wheat)
+
+Use a rubber band around jar so you can see how the starter rises.
+Cover starter with a loose lid and let it rest on counter till 
+the 1/4 of the starter is above the rubber band.
+Doubling depends on temperature, and this will take 1-3 days. 
+Store starter in the refrigerator for several days until it doubles.
+
+When doubled, use 125g for baking and make a new starter 
+using the leftover starter. 
+
+Sourdough starter is really tough. 
+You really can't hurt it.
+You can dry it out, freeze it, ignore it in the fridge, etc.
+But for best results, name your starter and talk to it to see how it's doing.
+Most sourdough recipes have you regularly discard a portion 
+of the starter, but that's not necessary if you bake sourdough
+regularly..
+If you make sourdough regularly, you won't need to discard any.
+If you don't make sourdough regularly, dry or freeze your starter.
+
