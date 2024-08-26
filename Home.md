@@ -7,6 +7,7 @@
 * [[Chana-Masala]]
 * [[Chili_Oil]]
 * [[Hummus]]
+* [[LentilSoup]]
 * [[MacAndCheese]]
 * [[Majadara]]
 * [[Pancakes]]
