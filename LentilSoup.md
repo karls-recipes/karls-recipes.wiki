@@ -16,11 +16,11 @@ until water has evaporated and onions have browned
 
 Grind spices to a powder:
 
+* 3g coriander seeds
 * 2.5g dried oregano
-* 2g coriander seeds
 * 1.5g cumin seeds
-* 0.5g tsp black pepper
-* <0.25g gochujang powder
+* 2g tsp black pepper
+* 1g gochujang powder
 
 ### Toast spices
 
