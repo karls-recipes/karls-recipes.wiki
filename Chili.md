@@ -25,7 +25,7 @@ As the onions cook, grind:
 
 * 30g minced garlic
 * 2 bay leaves
-* ground spices
+* 2/3 ground spices
 
 To reduce acidity, add:
 
@@ -51,7 +51,9 @@ Sauté 6oz Impossible Burger over medium heat till brown (8m):
 * 5g salt
 * 8g olive oil
 
-Stir into chili just before serving.
+Stir into chili just before serving along with:
+
+* remaining ground spices
 
 ### Serve with 
 
