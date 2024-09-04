@@ -35,6 +35,7 @@ To reduce acidity, add:
 ### Stir together and add:
 
 * 2 cup water
+* 20g Sauteed Onion (Better than Bouillon)
 * 14oz canned tomatoes
 * rinsed and drained beans
 * 16g [[Curts_Chili_Paste]]
