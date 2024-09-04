@@ -19,12 +19,12 @@ As the onions cook, grind:
 * 6g cumin seeds
 * 6g paprika
 * 4g turmeric
+* 8 curry leaves
 
 ### When onions are golden, add and saute for 30 seconds:
 
 * 30g minced garlic
 * 2 bay leaves
-* 8 curry leaves
 * ground spices
 
 To reduce acidity, add:
@@ -34,10 +34,10 @@ To reduce acidity, add:
 
 ### Stir together and add:
 
-* 1 cup water
+* 2 cup water
 * 14oz canned tomatoes
 * rinsed and drained beans
-* 140g [[Curts_Chili_Paste]]
+* 16g [[Curts_Chili_Paste]]
 
 Pressure cook HIGH in Instapot for 15 minutes
 
