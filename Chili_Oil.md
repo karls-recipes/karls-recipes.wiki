@@ -3,14 +3,14 @@
 ### Prepare oil
 Heat in saucepan on medium heat to 212F
 
-* 250g avocado oil 
+* 300g avocado oil 
 
 ### Prepare ingredients
 
 Slow infusers:
 
 * 200g onion, sliced
-* 1-3 fresh hot peppers, sliced
+* 3 fresh serrano peppers, sliced
 * 20g Go-Chu-Jang powder
 * 1 star anise
 * 1 cinnamon stick
@@ -21,9 +21,11 @@ Quick infusers:
 
 ### Simmer
 
-Add slow infusers to saucepan and simmer for 15m. 
-Adjust heat to keep temperature 200-212F 
-(although evaporation of water from wet ingredients should do that).
+Add slow infusers to saucepan and simmer for at 30% heat.
+
+Continue simmering until temperature rises and stays above 215F. 
+The water has evaporated when the temperature rises above 212F
+and the onions are gently carmelizing. (about 30m)
 
 Add quick infusers to saucepan and simmer for 5m.
 Adjust heat to keep temperature 200-212F 
