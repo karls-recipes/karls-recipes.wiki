@@ -4,8 +4,7 @@
 
 Add to Instapot:
 
-* 27g (2T) olive oil
-* 14g (1T) chili oil
+* 41g (3T) olive oil
 * 2oz water
 * 250g yellow onion (chopped)
 
@@ -16,11 +15,12 @@ until water has evaporated and onions have browned
 
 Grind spices to a powder:
 
-* 3g coriander seeds
-* 2.5g dried oregano
-* 1.5g cumin seeds
-* 2g tsp black pepper
+* 5g coriander seeds
+* 2g dried oregano
+* 2g cumin seeds
+* 1.5g tsp black pepper
 * 1g gochujang powder
+* 8 curry leaves
 
 ### Toast spices
 
@@ -41,17 +41,15 @@ Add to Instapot bowl:
 * 30g mung dal
 * 30g Sautéed Onion (Better than Boullion)
 * 300g yam (cubed in 17mm chunks)
-* 8 curry leaves
 
-Pressure cook 1m on High with 6m intermittent-release 
-followed by instant release.
+Pressure cook 1m on High with immediate release 
 
 ### Simmer
 
 Stir in:
 
-* 142g spinach or 67g small kale leaves (minced)
-* remaining spices
+* 100-142g spinach or 67g small kale leaves (minced)
+* remaining spices (as needed)
 
 Cook till greens are done to desired preference (0-1m)
 
