@@ -1,4 +1,4 @@
-## Making sourdough bread
+## Instapot proofer (optional)
 
 Add 6 cups water to Instapot and set it to Sous Vide at 80F.
 The Instapot will be your proofing chamber and will give
@@ -11,24 +11,16 @@ Add to bowl and stir thoroughly:
 
 | weight | ingredient |
 | :---: | :--- |
-| 275g | water (79% hydration)
+| 270g | water (79% hydration)
 | 125g | starter (see below)
-| 8g | salt
-| 125g | all-purpose flour
+| 7g | salt
+| 250g | all-purpose flour
 
-Grind wheat flour in Mock Mill on finest setting.
+Grind wheat flour in Mock Mill on finest setting. 
+Sift and regrind bran if necessary.
 
 | weight | ingredient |
-| 125g | rye 
-| 63g | einkorn
-| 62g | spelt
-
-Bran impedes bubble formation, so we need to strain it out.
-
-1. Strain ground flour into bowl with other ingredients and mix
-1. Regrind strained bran.
-1. Strain reground bran again into same bowl and mix
-1. Rreserve strained bran (about 45g)
+| 125g | various milled grains (spelt, einkorn, rye, etc.)
 
 Cover bowl and place in refrigerator overnight.
 A gluten network  will form and 
@@ -76,8 +68,11 @@ without having the air bubbles collapse.
 
 1. Stretch dough and add sharp inclusions (e.g., walnuts).
 1. Shape dough into boule
-1. Invert boule onto cotton handkerchief and place in banneton. 
-1. Let rest for one hour
+1. Spread a wet cotton handkerchief on the counter
+1. Sprinkle sesame seeds onto handkerchief to prevent dough from sticking
+1. Invert boule onto wet cotton handkerchief and place in banneton. 
+1. Sprinkle sesame seeds onto boule to prevent dough from sticking
+1. Cover and let rest for one hour
 
 ### Step 3. Baking
 
@@ -93,14 +88,13 @@ Preheat dutch oven
 
 * Cover banneton with a strip of parhment paper
 * Invert dough onto parchment paper 
-* Score dough with razor blade or scissors
+* Spray dough with water to facilitate scoring 
+* Score dough with razor blade 
 * Remove heated lid of dutch oven
 * Hold dough by parchment paper and lower it carefully onto heated lid of dutch oven
-* Spray dough with water to help sesame seeds adhere
-* Decorate with sesame seeds spray with water again
 * Cover dutch oven with heated bottom and return to oven
-* Bake for 30m
-* Uncover and bake for 9m
+* Bake for 35m
+* Uncover and bake for 10m
 
 Cool on rack for an hour. 
 Cutting with sharp knife or serrated bread knife
