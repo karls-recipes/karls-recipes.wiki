@@ -94,6 +94,7 @@ Preheat dutch oven
 * Hold dough by parchment paper and lower it carefully onto heated lid of dutch oven
 * Cover dutch oven with heated bottom and return to oven
 * Bake for 35m
+* Reduce heat to 425F
 * Uncover and bake for 10m
 
 Cool on rack for an hour. 
@@ -112,7 +113,7 @@ the variety of grains and be prepared for whatever you make.
 
 | Portion | Ingredient |
 | :---: | :--- |
-| 1/2 | rye flour
+| 1/2 | all-purpose flour
 | 1/2 | whole grain flour (e.g., rye/spelt/einkorn @ 2:1:1
 
 ### Prepare starter
