@@ -16,11 +16,9 @@ Lightly brown:
 Stir in and cook for 2 minutes with low pressure and quick-release:
 
 * lemongrass leaves tied in a bundle
-* 30g Maesri red panang curry paste
+* 20-30g Maesri red panang curry paste
 * 400ml coconut milk
-* 115g water
 * 100g carrots (chopped)
-* Green beans (sliced)
 * Paneer or firm tofu (cubed). 
 
 ### While sauce cooks, prepare:
@@ -35,7 +33,7 @@ Remove lemongrass leaves and add:
 
 * bell peppers 
 * broccoli
-* 35g Soy sauce
+* 25-35g Soy sauce
 * 25g Peanut butter blended with hot sauce
 
 Add and Sauté on Hi till sauce simmers, then turn to Lo
