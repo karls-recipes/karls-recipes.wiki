@@ -2,18 +2,26 @@
 
 | weight | ingredient |
 | :---: | :--- |
-} 125g | garbanzo beans (ideally soaked overnite and drained)
+| 125g | garbanzo beans (ideally soaked overnite and drained)
 | 300g | caulflower cut into bite-size chunks
 | 300g | onion, sliced
-} 100g | mushrooms, sliced
+| 100g | mushrooms, sliced
 | 40g | olive oil
 | 20g | garlic, chopped
-| | ground spices (coriander, cumin, gochujang, cardamom, fennel, turmeric, cloves)
 | 200g | potato cut into bite-size chunks
 | 200g | squash cut into bite-size chunks
 | 750g | water
-| 20g | Vegetable broth concentrate
-| | Lemon juice
+
+### Grind spices
+
+| weight | ingredient |
+| :---: | :--- |
+| 5g | coriander seeds
+| 5g | fennel seed
+| 2g | dried oregano
+| 2g | cumin seeds
+| 1.5g | black pepper
+| 1g | gochujang powder
 
 ### Instapot Pressure Cook HI
 
