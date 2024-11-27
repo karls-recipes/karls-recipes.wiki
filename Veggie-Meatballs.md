@@ -12,8 +12,8 @@ Add and brown
 * 100g (1/2) onion, minced
 
 Add and blend til fragrant
-* 2 cloves garlic, minced
-* 2 slices ginger, minced
+* 20g cloves garlic, minced
+* 10g ginger, minced
 * 2 pinches rosemary, minced
 
 Cool.
@@ -21,8 +21,8 @@ Cool.
 Blend fine:
 * drained garbanzo beans
 * 2g chopped dried tomatoes
-* 35g grated Jarlsberg cheese
-* 40g minced greens (e.g., cabbage, spinach, etc.)
+* 50g grated Jarlsberg cheese
+* 100g minced greens (e.g., cabbage, spinach, etc.)
 
 Add and blend fine:
 * cooled browned mushrooms mix

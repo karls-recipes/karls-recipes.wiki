@@ -2,7 +2,7 @@
 
 | weight | ingredient |
 | :---: | :--- |
-} 125g | garbanzo beans soaked overnite and drained
+} 125g | garbanzo beans (ideally soaked overnite and drained)
 | 300g | caulflower cut into bite-size chunks
 | 300g | onion, sliced
 } 100g | mushrooms, sliced
@@ -17,9 +17,10 @@
 
 ### Instapot Pressure Cook HI
 
-Cook for 10m HI pressure natural release:
+Cook HI pressure natural release, one of:
 
-* Garbanzo beans in water to cover
+* 125g soaked garbanzo beans in water to cover (10m)
+* 125g unsoaked garbanzo beans in water to cover(32m)
 
 ### Instapaot Sautée HI (with glass cover)
 
