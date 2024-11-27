@@ -17,7 +17,7 @@
 | weight | ingredient |
 | :---: | :--- |
 | 5g | coriander seeds
-| 5g | fennel seed
+| 2.5g | fennel seed
 | 2g | dried oregano
 | 2g | cumin seeds
 | 1.5g | black pepper
