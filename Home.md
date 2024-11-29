@@ -16,6 +16,7 @@
 * [[Potatoes-Au-Gratin]]
 * [[Potstickers]]
 * [[Sourdough]]
+* [[TadkaDal]]
 * [[Tajine]]
 * [[Veggie-Meatballs]]
 * [[Yogurt]]
