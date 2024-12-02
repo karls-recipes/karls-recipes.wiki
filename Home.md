@@ -6,7 +6,7 @@
 * [[Curts_Chili_Paste]]
 * [[Chana-Masala]]
 * [[Chili_Oil]]
-* [[Feijão]]
+* [[Feijao]]
 * [[Hummus]]
 * [[LentilSoup]]
 * [[MacAndCheese]]
