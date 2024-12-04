@@ -13,7 +13,7 @@ Drain and reserve liquid
 
 Gently carmelize onions
 
-* 40g olive oil
+* 20g olive oil
 * 300g onion, sliced
 * 100g mushrooms, sliced
 * 20g water to prevent burning
@@ -22,12 +22,12 @@ Gently carmelize onions
 
 While onions cook prepare spices
 
-* 5g coriander seeds
-* 2.5g fennel seed
+* 6g coriander seeds
+* 4g cumin seeds
+* 3g fennel seed
 * 2g dried oregano
-* 2g cumin seeds
+* 1.5g gochujang powder
 * 1.5g black pepper
-* 1g gochujang powder
 
 Roast with carmelized onions:
 
