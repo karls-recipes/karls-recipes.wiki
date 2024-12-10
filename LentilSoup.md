@@ -39,16 +39,20 @@ Add to Instapot bowl:
 * 120g green or brown lentils
 * 30g toor dal
 * 30g mung dal
-* 30g Sautéed Onion (Better than Boullion)
-* 300g yam (cubed in 17mm chunks)
+* 20g Sautéed Onion (Better than Bouillon)
 
 Pressure cook 1m on High with immediate release 
 
-### Simmer
+### Simmer Squash
+
+Cook to desired texture (about 8m)
+
+* 300g butternut squash (cubed)
+* OPTIONAL: hardy green vegetable (kale)
 
 Stir in:
 
-* 100-142g spinach or 67g small kale leaves (minced)
+* 40-140g tender green leafy vegetable (amaranth, spinach)
 * remaining spices (as needed)
 
 Cook till greens are done to desired preference (0-1m)
