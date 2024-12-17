@@ -27,7 +27,8 @@ While onions cook prepare spices
 * 3g fennel seed
 * 2g dried oregano
 * 1.5g gochujang powder
-* 1.5g black pepper
+* 1.5g turmeric
+* 1g black pepper
 
 Roast with carmelized onions:
 
@@ -36,15 +37,19 @@ Roast with carmelized onions:
 
 Cook till fragrant (about 30s)
 
-### Instapot sautée low (20m)
+### Instapot sautée low (10m)
 
-* 300g cauliflower cut into bite-size chunks
 * 20g garlic, chopped
-* 200g potato cut into bite-size chunks
-* 200g squash cut into bite-size chunks
+* 200g cauliflower, cut into bite-size chunks
+* 300g potato and/or butternut squash, cut into bite-size chunks
 * 20g veggie boullion
+* 1 stalk celery, sliced
 * garbanzo beans and liquid
-* 500g boiling water
+* 300g boiling water
+
+Add and simmer for 5-10m as desired
+
+* 1 bell pepper cubed
 
 ### Correct flavor
 
