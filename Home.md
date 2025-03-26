@@ -12,6 +12,7 @@
 * [[Majadara]]
 * [[Pancakes]]
 * [[Panang Curry]]
+* [[Pasta Tubetti]]
 * [[Potatoes-Au-Gratin]]
 * [[Potstickers]]
 * [[Sourdough]]
