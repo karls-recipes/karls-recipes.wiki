@@ -5,6 +5,7 @@
 * [[Chili]]
 * [[Curts_Chili_Paste]]
 * [[Chana-Masala]]
+* [[CranberrySourdoughMuffins]]
 * [[Feijao]]
 * [[LentilSoup]]
 * [[MacAndCheese]]
