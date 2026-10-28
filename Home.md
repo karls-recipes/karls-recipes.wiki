@@ -2,6 +2,7 @@
 
 ### Current Recipes:
 
+* [[Bell-Pepper-Rice]]
 * [[Chili]]
 * [[Curts_Chili_Paste]]
 * [[Chana-Masala]]
